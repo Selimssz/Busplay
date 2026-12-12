@@ -1,0 +1,37 @@
+BUSPLAY SON KULLANICI LİSANS SÖZLEŞMESİ (EULA)
+BUSPLAY END USER LICENSE AGREEMENT (PROPRIETARY / CLOSED-SOURCE)
+
+Telif Hakkı (c) 2026 BusPlay. Tüm Hakları Saklıdır.
+Copyright (c) 2026 BusPlay. All Rights Reserved.
+
+1. KAPALI KAYNAK MÜLKİYET HAKKI (PROPRIETARY SOFTWARE)
+BusPlay masaüstü uygulaması, ETS2 telemetri/DX11 eklentisi (busplay_plugin.dll),
+3D iPad Pro kabin modu (BusPlay_iPadPro_Coaches_Travego.scs), harita motoru
+(busplay-map-builder.exe) ve BusPlay Kurulum Sihirbazı (BusPlaySetup.exe) tamamen
+kapalı kaynak (closed-source) mülkiyetli yazılımdır. Tüm fikri mülkiyet hakları
+BusPlay geliştiricisine aittir.
+
+2. KULLANIM LİSANSI (GRANT OF LICENSE)
+Bu yazılımı kişisel, ticari olmayan amaçlarla kendi bilgisayarınızda Euro Truck
+Simulator 2 (ETS2) ile birlikte ücretsiz olarak kurabilir ve kullanabilirsiniz.
+
+3. KISITLAMALAR (RESTRICTIONS)
+Aşağıdaki eylemler kesinlikle yasaktır:
+  a) Yazılımın kaynak kodunu elde etmeye yönelik tersine mühendislik (reverse
+     engineering), decompile, disassemble veya binary yamama işlemleri yapmak;
+  b) Yazılımı veya bileşenlerini izinsiz olarak yeniden paketlemek, başka bir isimle
+     yayınlamak, satmak veya ticari gelir elde etmek amacıyla dağıtmak;
+  c) BusPlay telif hakkı bildirimlerini, logolarını veya lisans metinlerini kaldırmak.
+
+4. ÜÇÜNCÜ TARAF MARKALARI (THIRD-PARTY TRADEMARKS)
+Euro Truck Simulator 2 ve Coaches DLC, SCS Software s.r.o.'nun tescilli markalarıdır.
+Mercedes-Benz, Travego, Scania, MAN, Volvo ve Apple/iPad/CarPlay markaları ilgili
+hak sahiplerine aittir. BusPlay bağımsız bir topluluk projesidir ve resmi bir
+ortaklık iddiası taşımaz.
+
+5. GARANTİ REDDİ (DISCLAIMER OF WARRANTY)
+Yazılım "OLDUĞU GİBİ" (AS IS) sunulmaktadır. Kullanımdan doğabilecek doğrudan veya
+dolaylı zararlardan geliştirici sorumlu tutulamaz.
+
+Kurulumu tamamlayarak yukarıdaki BusPlay Lisans Sözleşmesi şartlarını kabul etmiş
+sayılırsınız.
