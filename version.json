@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "title": "BusPlay v1.0.0 — İlk Resmi Sürüm",
+  "version": "1.0.1",
+  "title": "BusPlay v1.0.1 — Yeni Harita & Rota Motoru",
   "releaseDate": "2026-12-12",
   "mandatory": false,
-  "sha256": "427277EA76FBB6711E4329F92FD0B2F043A3281BB7676861AF0B8521143B40B9",
+  "sha256": "30B37AE9D6B7B9B498E788A68D290268F778161ED91F9F9120C96CDC70A9F372",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.0 Resmi Sürüm:\n• 3D iPad Pro kabin ekranı (Scania Touring, MAN Lion's Coach, Volvo 9700 & Travego 16 SHD)\n• Orijinal ETS2 haritası, yön duyarlı kavşak rotası, hız sınırı, ⛔ kapalı yol & gerçek trafik ışıkları\n• 30 / 60 / 90 FPS sıfır kasma AVX2 kabin yayını + Türkçe klavye desteği\n• Otomatik araç algılayan Araç uygulaması (Travego / Scania / MAN)\n• Kabin içi hoparlör DSP + Online Konvoy arkadaş takibi + Canlı OTA güncelleme"
+  "notes": "BusPlay v1.0.1:\n• Harita ETS2 orijinal verisinden baştan çizildi (eksik yol/rampa/garaj girişi yok)\n• Bölünmüş otoyollar iki ayrı şerit olarak çiziliyor\n• Rota motoru yenilendi: tek yön kuralları, doğru şerit, kavşak içi gerçek şerit bağlantıları\n• Garaj, tamirhane, benzinlik ve otogardan rota başlatma/bitirme düzeltildi\n• Gereksiz ⛔ işaretleri temizlendi"
 }
