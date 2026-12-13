@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "title": "BusPlay v1.0.1 — Yeni Harita & Rota Motoru",
-  "releaseDate": "2026-12-12",
+  "version": "1.0.2",
+  "title": "BusPlay v1.0.2 — Convoy Uyumluluk, Akıllı HGS & Girilmez Yollar",
+  "releaseDate": "2026-12-13",
   "mandatory": false,
-  "sha256": "30B37AE9D6B7B9B498E788A68D290268F778161ED91F9F9120C96CDC70A9F372",
+  "sha256": "4906390A09E0CD9F0A8F883FD6E25434AFD33710A8C6135CBBBCCC67B9966120",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.1:\n• Harita ETS2 orijinal verisinden baştan çizildi (eksik yol/rampa/garaj girişi yok)\n• Bölünmüş otoyollar iki ayrı şerit olarak çiziliyor\n• Rota motoru yenilendi: tek yön kuralları, doğru şerit, kavşak içi gerçek şerit bağlantıları\n• Garaj, tamirhane, benzinlik ve otogardan rota başlatma/bitirme düzeltildi\n• Gereksiz ⛔ işaretleri temizlendi"
+  "notes": "BusPlay v1.0.2:\n• ETS2 Online / Convoy tam uyumluluk (mp_mod_optional: true — mod artık uyumsuz uyarısı vermez)\n• Akıllı HGS & Sınır Kapısı uyarıları: yalnızca mevcut rota veya öndeki yol üzerindeyse gösterilir, geçtikten sonra anında kaybolur\n• Yeni harita iskeletinde tüm gerçek ETS2 girilmez yol (⛔) bariyerleri doğru konumlandırıldı\n• Araç uygulamasında Scania/MAN alt gölge kenar temizliği yapıldı ve gereksiz iPad durum etiketi kaldırıldı"
 }
