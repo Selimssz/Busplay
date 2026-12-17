@@ -1,9 +1,9 @@
-{
-  "version": "1.0.5",
-  "title": "BusPlay v1.0.5 — ETS2 1.62.4 Uyumluluğu, Gerçek Kavşak Dönüş Sistemi & Konvoy Mod Güncellemesi",
+﻿{
+  "version": "1.0.6",
+  "title": "BusPlay v1.0.6 — Gerçek Yönlü GPS, 3B Otokorkuluk & Trafik Işığı, Yakın Takip, Spotify/YouTube Widget & Konvoy Takibi",
   "releaseDate": "2026-12-17",
   "mandatory": false,
-  "sha256": "C7C9B2009FF6F8D16B25041507A5752DA5346241083FBDEF3706CF8371982022",
+  "sha256": "3A0499D491430937D97B66B86EB08B8FF01FDE4599F0583D851B046DF4B3BAA2",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.5:\n• ETS2 1.62.4+ güncellemesi ve otomatik harita önbelleği yenileme desteği eklendi\n• GPS'te dönüş olmayan virajlı otoyollarda çıkan hayalet 'Sağa/Sola dön' uyarıları topolojik kavşak analizi ile giderildi\n• Tablet canlı yansıtma donanım D3D11 WGC altyapısına geçirildi (gerçek 30 / 60 / 90 FPS)\n• Araç ekranı yenilendi: desteklenmeyen kumanda butonları kaldırıldı, 6'lı modern telemetri widget'ları ve 5 parçalı detaylı hasar paneli eklendi\n• Sözleşmeli Seferler başlığına orijinal BusPlay logosu eklendi; çalışmayan radyolar ve WebAudio CORS sessiz kalma hatası düzeltildi\n• 3D BusPlay iPad kabin modu (v1.2.0) tamamen iç mekan (interior-only) ve sabit hash yapısına geçirildi"
+  "notes": "BusPlay v1.0.6:\n• Gerçek Yönlü GPS Motoru: Tek yönlü otoyol kavşakları, şerit yönleri ve araç bakış yönü hizalaması tamamen yenilenerek dönüşü olmayan yollardaki saçma U-dönüşleri ve ters yön rotaları giderildi; varışa gelince rota artık otomatik tamamlanıyor ve yeşil çizgi varış pinine tam bağlanıyor\n• 3B Yol Çizgileri, Orta Refüj Otokorkuluğu & 3B Trafik Işığı: Bölünmüş yollara metalik çelik otokorkuluk, şerit/kenar çizgileri, yol üstüne asılı 3B demirli trafik lambaları, şeffaf yön üçgeni ve Yakın 3B Arkadan Takip kamerası eklendi\n• 30 / 60 / 90 FPS Akıcılık & Çerçevesiz Pencere: WGC VSync faz kilidi, L1 önbellekli GPU yakalama ve tek geçişli DX11 aktarımıyla kasma ve pembe/kırmızı çerçeve sorunu giderildi\n• Spotify & YouTube Müzik Widget'ı: Windows SMTC entegrasyonu ile arka planda çalan Spotify ve tarayıcı YouTube müzikleri kapak görseli ve kontrol tuşlarıyla canlı görünüyor\n• Online Konvoy Arkadaş Takibi: 3 paralel sunucu (EMQX + HiveMQ + Mosquitto), Türkçe oda kodu desteği ve ekran dışı yön okları eklendi\n• Kurulum Sihirbazı & Arayüz Düzeltmeleri: Parlaklık sürgüsü takılması, kurulum penceresi taşmaları, Türkçe karakter kodlaması ve ETS2 1:19 km arama mesafeleri düzeltildi"
 }
