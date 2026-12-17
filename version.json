@@ -1,9 +1,9 @@
-﻿{
+{
   "version": "1.0.5",
   "title": "BusPlay v1.0.5 — ETS2 1.62.4 Uyumluluğu, Gerçek Kavşak Dönüş Sistemi & Konvoy Mod Güncellemesi",
   "releaseDate": "2026-12-17",
   "mandatory": false,
-  "sha256": "BF6EFB05192246E463360960E1902CA435E66D1C9FA2B52501C517CB5666D176",
+  "sha256": "C7C9B2009FF6F8D16B25041507A5752DA5346241083FBDEF3706CF8371982022",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.5:\n• ETS2 1.62.4+ güncellemesi ve otomatik harita önbelleği yenileme desteği eklendi\n• GPS'te dönüş olmayan virajlı otoyollarda çıkan hayalet 'Sağa/Sola dön' uyarıları topolojik kavşak analizi ile tamamen giderildi\n• Çok katlı köprülü kavşaklarda (üst geçit / alt geçit) 3B yükseklik ayrımı güçlendirildi\n• 3D BusPlay iPad kabin modu (v1.2.0) tamamen iç mekan (interior-only) ve sabit hash yapısına geçirilerek Convoy / Online uyumluluğu güncellendi"
+  "notes": "BusPlay v1.0.5:\n• ETS2 1.62.4+ güncellemesi ve otomatik harita önbelleği yenileme desteği eklendi\n• GPS'te dönüş olmayan virajlı otoyollarda çıkan hayalet 'Sağa/Sola dön' uyarıları topolojik kavşak analizi ile giderildi\n• Tablet canlı yansıtma donanım D3D11 WGC altyapısına geçirildi (gerçek 30 / 60 / 90 FPS)\n• Araç ekranı yenilendi: desteklenmeyen kumanda butonları kaldırıldı, 6'lı modern telemetri widget'ları ve 5 parçalı detaylı hasar paneli eklendi\n• Sözleşmeli Seferler başlığına orijinal BusPlay logosu eklendi; çalışmayan radyolar ve WebAudio CORS sessiz kalma hatası düzeltildi\n• 3D BusPlay iPad kabin modu (v1.2.0) tamamen iç mekan (interior-only) ve sabit hash yapısına geçirildi"
 }
