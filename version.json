@@ -1,9 +1,9 @@
-﻿﻿{
-  "version": "1.0.4",
-  "title": "BusPlay v1.0.4 — Akıcı CarPlay Fare, WebSocket Konvoy & İleri Şerit Rota Kilidi",
-  "releaseDate": "2026-12-14",
+﻿{
+  "version": "1.0.5",
+  "title": "BusPlay v1.0.5 — ETS2 1.62.4 Uyumluluğu, Gerçek Kavşak Dönüş Sistemi & Konvoy Mod Güncellemesi",
+  "releaseDate": "2026-12-17",
   "mandatory": false,
-  "sha256": "097BB006118417DE58426ACDF2EF1033FC5634F71F9B0E51482A3C4C86DA4B94",
+  "sha256": "BF6EFB05192246E463360960E1902CA435E66D1C9FA2B52501C517CB5666D176",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.4:\n• CarPlay fare akıcılığı düzeltildi: kabin içi kontrol modunda statik kare atlama kapatılarak tam 60 / 90 FPS sıfır gecikmeli imleç hareketi sağlandı\n• Online / Konvoy GPS yeni gerçek zamanlı WebSocket MQTT (yedek sunuculu) altyapısına geçirildi; hız limiti kaldırıldı, GPS sekmesinden çıkınca odadan düşme giderildi ve canlı bağlantı göstergesi eklendi\n• Dış kameradan iç kameraya (1) hızlı geçişlerde sesin 360 Hz boğuk modda takılı kalması tamamen giderildi\n• Bölünmüş otoyollarda dururken (0 km/sa) ters rota algılama ve ileri şerit kilidi güçlendirildi"
+  "notes": "BusPlay v1.0.5:\n• ETS2 1.62.4+ güncellemesi ve otomatik harita önbelleği yenileme desteği eklendi\n• GPS'te dönüş olmayan virajlı otoyollarda çıkan hayalet 'Sağa/Sola dön' uyarıları topolojik kavşak analizi ile tamamen giderildi\n• Çok katlı köprülü kavşaklarda (üst geçit / alt geçit) 3B yükseklik ayrımı güçlendirildi\n• 3D BusPlay iPad kabin modu (v1.2.0) tamamen iç mekan (interior-only) ve sabit hash yapısına geçirilerek Convoy / Online uyumluluğu güncellendi"
 }
