@@ -3,7 +3,7 @@
   "title": "BusPlay v1.0.9 — Gerçek Medya Ses Kontrolü, HD Bilinear 3D iPad Netliği, Asfalt 3D Takip & Arayüz İyileştirmeleri",
   "releaseDate": "2026-12-20",
   "mandatory": false,
-  "sha256": "54DAEAEF40112842E6FFCB157B22BB83397271C422E7C16D6A10EFFF9CA60F12",
+  "sha256": "3601E2950C51BAABE5A9D5B3767EF317DD9D0C69FF870E7E3D6A5D7B085FDC1A",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
   "notes": "BusPlay v1.0.9:\n• YouTube, YT Music, Spotify & Discord Ses Kontrolü: Ses arttırma/kısma çubuğu ve oyun içi kısayol tuşları artık doğrudan YouTube/YT Music oynatıcı sesini anlık yükseltip kısıyor; Google veya Discord açılınca arka plandaki müzik durmuyor\n• YouTube Tam Ekran & Fare/Türkçe Tuş Ataması: 3D kabin iPad'de YouTube tam ekran butonu düzeltildi; ses kısayollarına Fare Yan 1/2 ve Orta tuş atama + Ö/Ç/Ğ/Ü/Ş/İ Türkçe tuş adları eklendi\n• HD 1280×720 3D iPad Netliği & Yazı Büyüklüğü: 3D kabin iPad ölçeklemesi L1 Bilinear filtreye ve 1280×720 HD'ye yükseltildi; Çok Büyük yazı çakışmaları giderildi ve yazı büyüklüğü artık GPS harita etiketleriyle (şehir, benzinlik, konvoy) tam senkron çalışıyor\n• Tam Arka Asfalt 3D Takip & Kompakt GPS Arayüzü: Yeni alçak açılı 3D asfalt takip kamerası (ekran değişiminde kalıcı), 5 sn sonra gizlenen ülke rozeti, kompakt rota önizleme kartı, yenilenmiş Apple Maps tarzı trafik ışıkları, HGS gölge düzeltmesi ve takılı kalmayan harita sürükleme\n• Stabil CarPlay Sol Çubuk & Akıllı Müzik Widget'ı: Sol dock ikon titremesi giderildi ve müzik widget'ı artık Discord/sohbet uygulamaları yerine yalnızca gerçek müzik oynatıcılarını gösteriyor"
 }
