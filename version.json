@@ -1,9 +1,9 @@
-﻿{
-  "version": "1.0.6",
-  "title": "BusPlay v1.0.6 — Gerçek Yönlü GPS, 3B Otokorkuluk & Trafik Işığı, Yakın Takip, Spotify/YouTube Widget & Konvoy Takibi",
-  "releaseDate": "2026-12-17",
+{
+  "version": "1.0.7",
+  "title": "BusPlay v1.0.7 — AI Navigator 3.0, Orijinal ETS2 3D Binalar (.pmg), Yeni Nesil Vektör Yol Ağı, Otomatik Online Konvoy & Discord",
+  "releaseDate": "2026-12-19",
   "mandatory": false,
-  "sha256": "3A0499D491430937D97B66B86EB08B8FF01FDE4599F0583D851B046DF4B3BAA2",
+  "sha256": "F82CBDC4093DB19DCAE8A094F90DB91CEA7B71532526085AD9753F2BD8C2B258",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.6:\n• Gerçek Yönlü GPS Motoru: Tek yönlü otoyol kavşakları, şerit yönleri ve araç bakış yönü hizalaması tamamen yenilenerek dönüşü olmayan yollardaki saçma U-dönüşleri ve ters yön rotaları giderildi; varışa gelince rota artık otomatik tamamlanıyor ve yeşil çizgi varış pinine tam bağlanıyor\n• 3B Yol Çizgileri, Orta Refüj Otokorkuluğu & 3B Trafik Işığı: Bölünmüş yollara metalik çelik otokorkuluk, şerit/kenar çizgileri, yol üstüne asılı 3B demirli trafik lambaları, şeffaf yön üçgeni ve Yakın 3B Arkadan Takip kamerası eklendi\n• 30 / 60 / 90 FPS Akıcılık & Çerçevesiz Pencere: WGC VSync faz kilidi, L1 önbellekli GPU yakalama ve tek geçişli DX11 aktarımıyla kasma ve pembe/kırmızı çerçeve sorunu giderildi\n• Spotify & YouTube Müzik Widget'ı: Windows SMTC entegrasyonu ile arka planda çalan Spotify ve tarayıcı YouTube müzikleri kapak görseli ve kontrol tuşlarıyla canlı görünüyor\n• Online Konvoy Arkadaş Takibi: 3 paralel sunucu (EMQX + HiveMQ + Mosquitto), Türkçe oda kodu desteği ve ekran dışı yön okları eklendi\n• Kurulum Sihirbazı & Arayüz Düzeltmeleri: Parlaklık sürgüsü takılması, kurulum penceresi taşmaları, Türkçe karakter kodlaması ve ETS2 1:19 km arama mesafeleri düzeltildi"
+  "notes": "BusPlay v1.0.7:\n• Orijinal ETS2 3D Binalar (.pmg): Garaj, benzinlik, tamirhane, araç galerisi, otogar, gişe ve depo binaları doğrudan oyunun kendi .scs/.pmg arşivlerinden okunarak GPU WebGL2 3D olarak haritada gösteriliyor\n• AI Navigator 3.0 & Hedef Erişim Motoru: 5–500 km Avrupa rotalarında 0 zikzak ve 0.005 m hassasiyetle yol merkezine oturan rota çizgisi, akıllı döner kavşak/otoyol çıkış manevraları ve benzinlik/tamirhane gerçek araç girişine ulaşan rota bitişi\n• Yeni Nesil Vektör Yol Ağı: 12 katmanlı BPTL v5 harita motoru ile kesintisiz otoyol/kavşak birleşimleri, çakışmasız şerit çizgileri, düzeltilmiş köprü katmanları, zikzaksız şerit geçişleri ve yola tam oturan Girilmez (⛔) bariyerleri\n• Otomatik Online Mod (ETS2 Convoy): Manuel oda kodu girmeden aktif ETS2 Convoy oturumunu otomatik algılama ve arkadaşları canlı haritada takip etme\n• Resmî Discord Uygulaması: Ana ekran ve dock üzerinden tam sahne Discord WebView2 desteği ve sürüş sırasında arka planda kesintisiz sesli sohbet"
 }
