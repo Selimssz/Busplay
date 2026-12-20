@@ -1,9 +1,9 @@
 {
-  "version": "1.0.11",
-  "title": "BusPlay v1.0.11 — NVIDIA/DX11 GPU %99 Optimizasyon & Sıfır-Kilit Eklenti Güncellemesi",
+  "version": "1.0.12",
+  "title": "BusPlay v1.0.12 — Siyah Ekran Düzeltmesi + NVIDIA/DX11 GPU %99 Optimizasyonu",
   "releaseDate": "2026-12-20",
-  "mandatory": false,
-  "sha256": "F029795DD9D744E10513D991AD27505B994630FBB33D5F7EA2163D34CC407286",
+  "mandatory": true,
+  "sha256": "94826FA90F7784B28F4ECF4351FF5BFE54ED75F374118A65F00383B50F898F29",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.11:\n• ETS2 DX11 Sıfır-Kilit Eklenti Düzeltmesi (NVIDIA/AMD): busplay_plugin.dll içinde 3D iPad dokusu yakalandıktan sonra her DX11 Map/Unmap/Copy çağrısında açık kalan Mutex taraması kapatıldı — ETS2 render thread yükü 0'a indirildi\n• WebGL2 Harita %70 Daha Düşük GPU Yükü: 1440p/4K/HiDPI ekranlarda gereksiz 2560×1440 4× MSAA render tavanı 1600×900 (1.25× DPR) seviyesine optimize edildi\n• Hafifletilmiş Harita Cam Efekti & 3D iPad Akıcılığı: Canlı harita üzerindeki ağır backdrop-filter bulanıklaştırmaları hafifletildi; AVX2/SSE2 SIMD + 0 kare kayıplı WGC zamanlaması dahil"
+  "notes": "BusPlay v1.0.12:\n• Siyah Ekran Acil Düzeltmesi: v1.0.11 paketindeki UTF-8 kodlama hatası giderildi ve JS paketi doğrulandı\n• ETS2 DX11 Sıfır-Kilit Eklenti Düzeltmesi (NVIDIA/AMD): busplay_plugin.dll içinde 3D iPad dokusu yakalandıktan sonra her DX11 Map/Unmap/Copy çağrısında açık kalan Mutex taraması kapatıldı\n• WebGL2 Harita ~%70 Daha Düşük GPU Yükü & 3D iPad Akıcılığı: 1.25× DPR (1600×900) tavanı, hafifletilmiş cam efektleri, AVX2/SSE2 SIMD ölçekleme ve 0 kare kayıplı WGC zamanlaması"
 }
