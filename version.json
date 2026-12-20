@@ -1,9 +1,9 @@
 {
-  "version": "1.0.14",
-  "title": "BusPlay v1.0.14 — NVIDIA RTX 50/40/30/20 & AMD RX GPU Profil Motoru + Sıfır-Beklemeli DX11 DMA",
+  "version": "1.0.15",
+  "title": "BusPlay v1.0.15 — Maksimum GPU Tasarrufu (4x MSAA & Blur Kaldırma + 3x3 Karo + 60 FPS Tavan)",
   "releaseDate": "2026-12-20",
   "mandatory": false,
-  "sha256": "C679BD01EC4FF7B544EC0D56F6B5CD5C152B60256C68A9B6989100D43F970001",
+  "sha256": "685A2FE7300314D50A528895FB7FCE6A3C0C83050EA273043BE6DA6EE66C7FBF",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.14:\n• NVIDIA RTX 50/40/30/20 & AMD RX 9000/7000/6000/5000 + Intel Arc/iGPU Donanım Profil Motoru: Ekran kartı mimarisi DXGI üzerinden otomatik tanınır; çift GPU sistemlerde harici kart kilitlenir ve WebGL2 MSAA/DPR/karo profili karta göre otomatik optimize edilir\n• NVIDIA/AMD Sıfır-Beklemeli DX11 DMA Aktarımı (busplay_plugin.dll): ETS2 Present() içindeki DEFAULT doku UpdateSubresource stall'ı kaldırıldı; yerine kalıcı D3D11_USAGE_DYNAMIC + MAP_WRITE_DISCARD + GPU CopyResource DMA + 14 ms aktarım korumasına geçildi\n• Boşta 0 FPS Ana Ekran & 256-Noktalı Statik Kare Atlama: Ana ekrandaki sonsuz CSS animasyonları kaldırıldı ve aynı karelerin ETS2'ye tekrar yüklenmesi engellendi"
+  "notes": "BusPlay v1.0.15:\n• WebGL2 4x MSAA Kaldırıldı (-%75 Harita GPU Yükü): RTX 50/40/30/20 ve AMD RX kartlarda ETS2 yanında ağır GPU yükü oluşturan 4x MSAA kapatıldı\n• 3x3 Akıllı Karo Sınırı (-%64 Draw Call): Sürüş zoomunda 25 karo yerine 9 karo çizilerek ekran kartı yükü ciddi oranda düşürüldü\n• Sıfır GPU Blur Kompozitör Yükü: Canlı harita üzerindeki tüm ağır backdrop-filter bulanıklaştırma geçişleri kaldırıldı\n• 60 FPS Akıllı Kabin iPad Tavanı: WGC + DX11 DMA yakalama 60 FPS tavanına sabitlenerek RTX/RX kartların ETS2 yanında %100'e kilitlenmesi engellendi"
 }
