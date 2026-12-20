@@ -1,9 +1,9 @@
 {
-  "version": "1.0.12",
-  "title": "BusPlay v1.0.12 — Siyah Ekran Düzeltmesi + NVIDIA/DX11 GPU %99 Optimizasyonu",
+  "version": "1.0.13",
+  "title": "BusPlay v1.0.13 — Çift GPU (iGPU/RTX) Adaptör Eşleştirme & Düşük CPU Kullanımı",
   "releaseDate": "2026-12-20",
-  "mandatory": true,
-  "sha256": "94826FA90F7784B28F4ECF4351FF5BFE54ED75F374118A65F00383B50F898F29",
+  "mandatory": false,
+  "sha256": "97E150277504F578D859D2342B05EE1B7E6407E58F6FFA7A72EB52AEC6F1F567",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.12:\n• Siyah Ekran Acil Düzeltmesi: v1.0.11 paketindeki UTF-8 kodlama hatası giderildi ve JS paketi doğrulandı\n• ETS2 DX11 Sıfır-Kilit Eklenti Düzeltmesi (NVIDIA/AMD): busplay_plugin.dll içinde 3D iPad dokusu yakalandıktan sonra her DX11 Map/Unmap/Copy çağrısında açık kalan Mutex taraması kapatıldı\n• WebGL2 Harita ~%70 Daha Düşük GPU Yükü & 3D iPad Akıcılığı: 1.25× DPR (1600×900) tavanı, hafifletilmiş cam efektleri, AVX2/SSE2 SIMD ölçekleme ve 0 kare kayıplı WGC zamanlaması"
+  "notes": "BusPlay v1.0.13:\n• Çift GPU (AMD/Intel iGPU + RTX/RX) Adaptör Eşleştirme: 3D kabin iPad yakalama cihazı artık varsayılan GPU 0 (iGPU) yerine doğrudan monitörün bağlı olduğu harici ekran kartında (RTX/RX) açılıyor — çapraz-GPU PCIe kopyası ve takılma tamamen kaldırıldı\n• Tek İş Parçacıklı L1 + AVX2 SIMD Ölçekleme: Yüksek DPI ekranlarda %15 CPU tüketen 4 çekirdekli Parallel.For ölçekleyici kaldırılarak tek-geçişli L1 önbellekli yatay + AVX2 SIMD dikey ölçeklemeye geçildi\n• Tüm v1.0.12 Optimizasyonları Dahil: Sıfır-kilit DX11 eklentisi (busplay_plugin.dll) ve %70 daha düşük WebGL2 harita GPU yükü"
 }
