@@ -1,9 +1,9 @@
 {
-  "version": "1.0.15",
-  "title": "BusPlay v1.0.15 — Maksimum GPU Tasarrufu (4x MSAA & Blur Kaldırma + 3x3 Karo + 60 FPS Tavan)",
+  "version": "1.1.0",
+  "title": "BusPlay v1.1.0 — Yeni Klima & 3D Cam Buğusu + Volvo 9700 Hayalet Ekran + 90 FPS OLED",
   "releaseDate": "2026-12-20",
   "mandatory": false,
-  "sha256": "685A2FE7300314D50A528895FB7FCE6A3C0C83050EA273043BE6DA6EE66C7FBF",
+  "sha256": "7ADAF61FB149E4EF0C237F28EA44A1BF447D801732E8123554F0DF9F2413A34F",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.15:\n• WebGL2 4x MSAA Kaldırıldı (-%75 Harita GPU Yükü): RTX 50/40/30/20 ve AMD RX kartlarda ETS2 yanında ağır GPU yükü oluşturan 4x MSAA kapatıldı\n• 3x3 Akıllı Karo Sınırı (-%64 Draw Call): Sürüş zoomunda 25 karo yerine 9 karo çizilerek ekran kartı yükü ciddi oranda düşürüldü\n• Sıfır GPU Blur Kompozitör Yükü: Canlı harita üzerindeki tüm ağır backdrop-filter bulanıklaştırma geçişleri kaldırıldı\n• 60 FPS Akıllı Kabin iPad Tavanı: WGC + DX11 DMA yakalama 60 FPS tavanına sabitlenerek RTX/RX kartların ETS2 yanında %100'e kilitlenmesi engellendi"
+  "notes": "BusPlay v1.1.0 Büyük Güncelleme:\n• 🎁 Sürpriz Yenilik — Çift Bölgeli Klima & 3D Cam Buğusu: Kaptan/Yolcu ayrı sıcaklık, 5 kademeli fan, A/C, İç Hava, Buğu Çözme (Defrost) ve gerçekçi kabin fan/röle sesleri\n• Akıcı 30 FPS 3D Cam Buğusu: Yağmurda otobüsün gerçek ön ve yan camları buğulanır; Buğu Çözme ile ~35–45 sn içinde pürüzsüz sıcak hava dalgasıyla çözülür\n• Volvo 9700 Hayalet Ekran Göstergesi: Volvo 9700’ün orijinal göstergesi yerine BusPlay’e bağlı özel dijital gösterge (hız, devir, P-R-N-D vites, hasar, Spotify/YouTube Music kapak + ritim, I tuşuyla sayfa geçişi, açılış/kapanış animasyonu)\n• Gerçek 90 FPS Ultra Akıcılık: 60 FPS tavanı kaldırıldı; 90 FPS WGC + DX11 DMA kabin yansıtma, 90 Hz telemetri ve sıfır-kopya GPU WebView2 hızlandırması\n• Canlı OLED Ekran Kalibrasyonu: Hem masaüstü uygulaması hem 3D iPad Pro / Volvo ekranı gündüz ve gece daha canlı ve keskin\n• Yenilenen Kurulum & Güncelleme Sihirbazı: Sürpriz Klima tanıtım kartı, Volvo hayalet ekran ve 90 FPS öne çıkanlarıyla güncellendi"
 }
