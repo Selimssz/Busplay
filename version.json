@@ -1,9 +1,9 @@
 {
-  "version": "1.0.10",
-  "title": "BusPlay v1.0.10 — 3D Kabin iPad Akıcılık & GPU Kare Zamanlama Düzeltmesi",
+  "version": "1.0.11",
+  "title": "BusPlay v1.0.11 — NVIDIA/DX11 GPU %99 Optimizasyon & Sıfır-Kilit Eklenti Güncellemesi",
   "releaseDate": "2026-12-20",
   "mandatory": false,
-  "sha256": "66C7438E0EA8F0BCCF971563EDD7120EDF9339459170E1B8E8EFA3169CB5C1AB",
+  "sha256": "F029795DD9D744E10513D991AD27505B994630FBB33D5F7EA2163D34CC407286",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.0.10:\n• 3D Kabin iPad Akıcılık Düzeltmesi (AVX2/SSE2 SIMD): 1280×720 → 1280×800 HD Bilinear ölçekleme AVX2/SSE2 SIMD hızlı yoluna ve DPI ölçekli ekranlar için 4 şeritli paralel işlemeye taşındı (~30× daha düşük CPU yükü)\n• Yüksek GPU Yükünde Kare Düşürme Düzeltmesi: ETS2 ekran kartını %95–99 kullandığında WGC dokusunun kare atlamasına yol açan DO_NOT_WAIT döngüsü giderildi; arka plan iş parçacığında 0 kare kaybı ile akıcı aktarım sağlandı\n• Kare Zamanlama & Faz İyileştirmesi: Çift uyku gecikmesi kaldırıldı ve WGC yeni kare sinyaliyle <1 ms gecikmeli senkronizasyon eklendi"
+  "notes": "BusPlay v1.0.11:\n• ETS2 DX11 Sıfır-Kilit Eklenti Düzeltmesi (NVIDIA/AMD): busplay_plugin.dll içinde 3D iPad dokusu yakalandıktan sonra her DX11 Map/Unmap/Copy çağrısında açık kalan Mutex taraması kapatıldı — ETS2 render thread yükü 0'a indirildi\n• WebGL2 Harita %70 Daha Düşük GPU Yükü: 1440p/4K/HiDPI ekranlarda gereksiz 2560×1440 4× MSAA render tavanı 1600×900 (1.25× DPR) seviyesine optimize edildi\n• Hafifletilmiş Harita Cam Efekti & 3D iPad Akıcılığı: Canlı harita üzerindeki ağır backdrop-filter bulanıklaştırmaları hafifletildi; AVX2/SSE2 SIMD + 0 kare kayıplı WGC zamanlaması dahil"
 }
