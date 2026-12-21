@@ -1,9 +1,9 @@
 {
-  "version": "1.1.2",
-  "title": "BusPlay v1.1.2 — Acil Yama: GPS Yol Yükleme & Volvo Hayalet Ekran Akıcılık Düzeltmesi",
+  "version": "1.1.1",
+  "title": "BusPlay v1.1.1 — Harita ve Performans Güncellemesi",
   "releaseDate": "2026-12-21",
-  "mandatory": true,
-  "sha256": "BF9CCB037281D9E662525D49683E765CB2BABE2171C9C8AE411E45591370BE77",
+  "mandatory": false,
+  "sha256": "AD92C3B6EBBC7E35C26160A259D759317CCF4E9239DD434CC79A326C47D4E9B4",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.2 Acil Yama Notları:\n• 🧭 Kritik GPS Harita Düzeltmesi: Avrupa'nın merkezinden uzak şehirlerde (Türkiye, İspanya, İtalya vb.) detaylı harita karelerinin frustum culling nedeniyle atlanıp yolların kesik/eksik görünmesine yol açan kamera-bağıl projeksiyon hatası tamamen giderildi\n• 📱 Volvo 9700 Hayalet Ekran Akıcılık & Kapanış Düzeltmesi: Sürüş ve motor kapanış animasyonu (GÖRÜŞÜRÜZ) sırasındaki 20 FPS / 4 FPS kasma sorunu giderilerek akıcı 45 FPS'e çıkarıldı; bekleme ekranında gereksiz bellek kopyalamasını atlayan hızlı dirty-frame filtresi eklendi"
+  "notes": "BusPlay v1.1.1 – Harita ve Performans Güncellemesi:\n• 🗺️ Harita Sistemi: 96 karolu Avrupa haritası için yükleme sistemi geliştirildi; karoların yüklenmesi/çizilmesi, yakınlaştırma-uzaklaştırma geçişleri ve bölge sürekliliği optimize edildi; overview haritası arka planda yüklenirken GPS çalışmaya devam ediyor\n• ⚡ Performans ve Bellek: Akıllı karo yükleme ve önceliklendirme, HDD ve SSD depolama profillerine uygun yükleme stratejileri, 256 MB RawTileByteCache ve LRU bellek yönetimi iyileştirildi\n• 🧭 Navigasyon: GPS ve harita yükleme süreçleri birbirinden bağımsız hale getirildi; bölge değişimlerinde görünür karoların yüklenmesi iyileştirildi; BPRG v3 ve AI Navigator 3.0 altyapısı korundu\n• 🔧 Kararlılık: WebGL2 harita çizim süreci ve karo yükleme hata yönetimi geliştirildi; 5 farklı ülke geçişinde görünür karo çizimi canlı doğrulandı"
 }
