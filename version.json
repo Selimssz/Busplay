@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
-  "title": "BusPlay v1.1.1 — Harita ve Performans Güncellemesi",
+  "version": "1.1.2",
+  "title": "BusPlay v1.1.2 — GPS Engine 2.0, Volvo 9700 Canlı Gösterge & 3D iPad Netliği",
   "releaseDate": "2026-12-21",
   "mandatory": false,
-  "sha256": "AD92C3B6EBBC7E35C26160A259D759317CCF4E9239DD434CC79A326C47D4E9B4",
+  "sha256": "DD7DD2F1CCDBBAB303D6E965076A3F059787DA6690A6EE086461EF99B37DA19C",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.1 – Harita ve Performans Güncellemesi:\n• 🗺️ Harita Sistemi: 96 karolu Avrupa haritası için yükleme sistemi geliştirildi; karoların yüklenmesi/çizilmesi, yakınlaştırma-uzaklaştırma geçişleri ve bölge sürekliliği optimize edildi; overview haritası arka planda yüklenirken GPS çalışmaya devam ediyor\n• ⚡ Performans ve Bellek: Akıllı karo yükleme ve önceliklendirme, HDD ve SSD depolama profillerine uygun yükleme stratejileri, 256 MB RawTileByteCache ve LRU bellek yönetimi iyileştirildi\n• 🧭 Navigasyon: GPS ve harita yükleme süreçleri birbirinden bağımsız hale getirildi; bölge değişimlerinde görünür karoların yüklenmesi iyileştirildi; BPRG v3 ve AI Navigator 3.0 altyapısı korundu\n• 🔧 Kararlılık: WebGL2 harita çizim süreci ve karo yükleme hata yönetimi geliştirildi; 5 farklı ülke geçişinde görünür karo çizimi canlı doğrulandı"
+  "notes": "BusPlay v1.1.2 – GPS Engine 2.0, Volvo 9700 & 3D iPad Netliği Güncellemesi:\n• 🧭 GPS Engine 2.0: 7 durumlu akıllı GPS durum makinesi, standstill kilidi, jitter filtresi, sınırlı dead-reckoning, çok faktörlü map matching (paralel yol ayrımı + kavşak topolojisi), monoton rota ilerlemesi, sapma hysteresis/cooldown ve Ctrl+Shift+G GPS Diagnostics paneli (canlı JSONL kayıt destekli) eklendi\n• 🚌 Volvo 9700 Canlı Dijital Gösterge: Açılışta mavi halkada donma sorunu 2D 16×12 ızgara hash yenilemesiyle tamamen giderildi; 45 FPS canlı akış doğrulandı\n• 📱 3D iPad Pro Yazı Netliği: GDI HALFTONE ve L1 önbellekli 5-tap metin keskinleştirme filtresiyle kabin ekranı yazıları çok daha net ve okunaklı hale getirildi\n• ✨ Arayüz & Güncelleme Sihirbazı: Performans Monitörü Ayarlar'da kendi özel satırına taşındı; Güncelleme Sihirbazı yeni animasyonlu kartlarla tamamen yenilendi"
 }
