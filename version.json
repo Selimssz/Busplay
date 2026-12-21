@@ -1,9 +1,9 @@
 {
-  "version": "1.1.2",
-  "title": "BusPlay v1.1.2 — GPS Engine 2.0, Volvo 9700 Canlı Gösterge & 3D iPad Netliği",
+  "version": "1.1.3",
+  "title": "BusPlay v1.1.3 — Intelligent Navigation 4.0, 10 Hz Online Konvoy & 3D iPad Netliği",
   "releaseDate": "2026-12-21",
   "mandatory": false,
-  "sha256": "DD7DD2F1CCDBBAB303D6E965076A3F059787DA6690A6EE086461EF99B37DA19C",
+  "sha256": "C40DC99C4DDEB253D82315C0AE04A8FD03B84DB3FDC1E206845D1FBA973C9ED5",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.2 – GPS Engine 2.0, Volvo 9700 & 3D iPad Netliği Güncellemesi:\n• 🧭 GPS Engine 2.0: 7 durumlu akıllı GPS durum makinesi, standstill kilidi, jitter filtresi, sınırlı dead-reckoning, çok faktörlü map matching (paralel yol ayrımı + kavşak topolojisi), monoton rota ilerlemesi, sapma hysteresis/cooldown ve Ctrl+Shift+G GPS Diagnostics paneli (canlı JSONL kayıt destekli) eklendi\n• 🚌 Volvo 9700 Canlı Dijital Gösterge: Açılışta mavi halkada donma sorunu 2D 16×12 ızgara hash yenilemesiyle tamamen giderildi; 45 FPS canlı akış doğrulandı\n• 📱 3D iPad Pro Yazı Netliği: GDI HALFTONE ve L1 önbellekli 5-tap metin keskinleştirme filtresiyle kabin ekranı yazıları çok daha net ve okunaklı hale getirildi\n• ✨ Arayüz & Güncelleme Sihirbazı: Performans Monitörü Ayarlar'da kendi özel satırına taşındı; Güncelleme Sihirbazı yeni animasyonlu kartlarla tamamen yenilendi"
+  "notes": "BusPlay v1.1.3 – Intelligent Navigation 4.0, Akıcı Online Konvoy & 3D iPad Netliği Güncellemesi:\n• 🧭 Intelligent Navigation 4.0 & Yol Uyarıları: 6 durumlu manevra motoru, 7 faktörlü kavşak karar sistemi ve 10 akıllı yol uyarısı (kapalı yol bariyeri, keskin viraj, dik iniş/çıkış, tünel, köprü, karmaşık kavşak) üst-orta Liquid Glass manevra widget'ına çakışmasız entegre edildi\n• 🌐 Akıcı 10 Hz Online Konvoy: Park halindeyken 2 FPS'ye düşen idle-skip hatası giderildi; hem ön planda hem arka planda 10 Hz (100 ms) konum yayını ve yumuşatılmış hız filtresiyle online oyuncular pürüzsüz akar\n• 📡 Animasyonlu \"Oyun Bekleniyor\" GPS Widget'ı: ETS2 kapalıyken GPS artık gezinmez; dönen radar halkalı ve canlı sinyal göstergeli yeni widget gösterilir\n• 📱 3D iPad Pro Yazı Büyütme & Keskinlik: 1.18× doğal Chromium vektör ölçeği, güçlendirilmiş 5/8 keskinleştirme filtresi (simge durumundayken de aktif) ve piksel hizalı 3D iPad fare/uygulama koordinatları\n• 🚌 Seferler & 3D Harita Düzeltmeleri: Seferler → GPS rota oluşturma ve 2 aşamalı otogar geçişindeki (0,0) başlangıç konumu hatası giderildi; 3D .pmg gişe/tesis binalarındaki derinlik yırtılması ve 420-üçgen kesilme sorunu çözüldü"
 }
