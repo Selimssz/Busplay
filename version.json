@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
-  "title": "BusPlay v1.1.1 — Cross-GPU Performans Motoru, 3D Tüneller & Binalar, Volvo iOS Widget GPS & HDD Harita Hızlandırma",
+  "version": "1.1.2",
+  "title": "BusPlay v1.1.2 — Acil Yama: GPS Yol Yükleme & Volvo Hayalet Ekran Akıcılık Düzeltmesi",
   "releaseDate": "2026-12-21",
-  "mandatory": false,
-  "sha256": "286B869506D10D056C0611DC852E6AD7D32AB3960BF5C7957BC544F94031436E",
+  "mandatory": true,
+  "sha256": "BF9CCB037281D9E662525D49683E765CB2BABE2171C9C8AE411E45591370BE77",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.1 Güncelleme & Yama Notları:\n• 🚀 NVIDIA, AMD Radeon & Intel Cross-GPU Performans Motoru: Ekran kartı üreticisine özel dinamik LOD, 2D View-Frustum Culling, Adaptive Render Engine (Low/Balanced/High/Ultra), boşta 0% GPU (Idle-Skip) ve dahili Performans Monitörü (Ctrl+Shift+P)\n• 🏔️ 3D Tüneller & Gerçek ETS2 Şehir Binaları: GPS haritasında artık gerçek ETS2 tünelleri, otogarlar, benzinlikler, tamirhaneler ve önemli şehir yapıları 3D olarak çiziliyor\n• 📱 Volvo 9700 Hayalet Ekran — iOS / CarPlay Ultra Widget GPS: Tam ekran 3D GPS (G) görünümüne Dynamic Island (saat, sinyaller, CC, retarder, P), iOS Now Playing medya kartı, Apple Maps manevra/varış kartı, hız/vites ve yakıt/devir widgetları eklendi\n• 🧭 GPS Rota & Harita Düzeltmeleri: Otoyol kavşaklarındaki zikzak çizim sorunu giderildi, Volvo ekranı GPS çizgisi iPad ile birebir hizalandı ve GPS favori mekan kaydetme eklendi\n• 💾 Hard Disk (HDD) Harita Yükleme Optimizasyonu: Setup ve harita oluşturucuda sıralı disk yazımı, atomik önbellek kaydı, gereksiz tekrar kurulum engeli, 48 bölgelik RAM önbelleği ve sürüş yönüne ön-yükleme (prefetch) ile bölge sınırında harita kesilmesi giderildi\n• 🌧️ Akıllı Yağmur & 3D Cam Buğusu İyileştirmesi: Cam buğulanması artık kısa silecek dokunuşlarında değil, yalnızca gerçek yağmurda (12 sn kesintisiz silecek) devreye giriyor; MAN, Scania, Volvo ve Travego iç camlarına milimetrik oturtuldu\n• 🔊 Ses & Arka Plan Medya İyileştirmeleri: YouTube/Spotify arka plan ses kopması giderildi, uygulama ses seviyeleri logaritmik kabin eğrisiyle dengelendi ve klima sesleri (iç/dış kamera geçişi, kompresör kavrama, röle tıkırtısı) zenginleştirildi"
+  "notes": "BusPlay v1.1.2 Acil Yama Notları:\n• 🧭 Kritik GPS Harita Düzeltmesi: Avrupa'nın merkezinden uzak şehirlerde (Türkiye, İspanya, İtalya vb.) detaylı harita karelerinin frustum culling nedeniyle atlanıp yolların kesik/eksik görünmesine yol açan kamera-bağıl projeksiyon hatası tamamen giderildi\n• 📱 Volvo 9700 Hayalet Ekran Akıcılık & Kapanış Düzeltmesi: Sürüş ve motor kapanış animasyonu (GÖRÜŞÜRÜZ) sırasındaki 20 FPS / 4 FPS kasma sorunu giderilerek akıcı 45 FPS'e çıkarıldı; bekleme ekranında gereksiz bellek kopyalamasını atlayan hızlı dirty-frame filtresi eklendi"
 }
