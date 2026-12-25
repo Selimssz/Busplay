@@ -1,9 +1,9 @@
 {
-  "version": "1.1.4",
-  "title": "BusPlay v1.1.4 — Anti-Teleportation GPS, Road Rendering Engine 3.5 & 60 FPS Volvo",
-  "releaseDate": "2026-12-21",
+  "version": "1.1.5",
+  "title": "BusPlay v1.1.5 — MAN 2027 Hayalet Ekran, OpenGL + DX11, Zero-FPS-Loss Engine & 3D Kabin Akustiği",
+  "releaseDate": "2026-12-25",
   "mandatory": false,
-  "sha256": "5C663F0EC50F17E686A92502D95C1970DEC6CB4265106F960A055285CCC10E27",
+  "sha256": "B26D28BADD9FDBA8706CDA1AA0EFDFD2FBCE3AE81F43067D0977A5A95D832676",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.4 – Anti-Teleportation GPS, Road Rendering Engine 3.5 & 60 FPS Volvo Güncellemesi:\n• 🛡️ Anti-Teleportation Engine 1.0: Araç ışınlanma ve rota seçince kasma sorunu kök nedeninden çözüldü; ham telemetri, render konumu ve harita eşleştirme katmanları ayrıştırılarak akıcı 60 FPS sürüş sağlandı\n• 🛣️ Road & Navigation Rendering Engine 3.5: Yeşil rota artık WebGL2 3D perspektif şeridiyle yol yüzeyine tam oturuyor; düz otoyollardaki kavşak sapmaları, kavisli köprü/rampa zikzakları ve yapay S-dalgaları temizlendi\n• ⬆️ Hıza Duyarlı GPU Yön Okları: Araç 0 km/h dururken yön okları tamamen sabit kalır; hızlandıkça (5–120 km/h) ve geri viteste akıcı biçimde hızla orantılı ilerler\n• 🚌 Volvo 9700 60 FPS & 3D Yükseklik Hizalaması: Hayalet ekran 60 FPS'ye yükseltildi, kapanış animasyonundaki takılma giderildi ve 3D [x, y, z] yükseklik aktarımıyla yeşil rota yüksek rakımlı otoyollara birebir oturdu\n• ✨ Temiz Avrupa Şerit Çizgileri & Klima Arayüzü: Piksel kaplama korumalı %30 Avrupa kesikli şeritleri, yumuşatılmış yol kenar konturları, zemine oturan ⛔ bariyer işaretleri ve sadeleştirilmiş Klima üst barı"
+  "notes": "BusPlay v1.1.5 – MAN 2027 Hayalet Ekran, OpenGL + DX11, Zero-FPS-Loss Engine & 3D Kabin Akustiği Güncellemesi:\n• 🦁 MAN Lion's Coach 2027 Hayalet Ekran & Tam Ekran GPS: Gerçek 3D kokpit entegrasyonu, 60 FPS açılış/kapanış/sayfa geçiş animasyonları, G tuşu ile tam ekran GPS HUD ve kabin ışığında net kadranlar\n• ⚡ Zero-FPS-Loss Optimization Engine 1.0 & OpenGL + DX11: DirectX 11 yanında tam OpenGL desteği; ETS2 açıkken otomatik Performans Modu, -%66 telemetri IPC yükü, akıllı 30/60 FPS dengeleme ve gerçek zamanlı darboğaz profilleyici\n• 🔊 3D Otobüs Kabin Akustik Ses Sistemi & Yeni Müzik Widget'ı: MAN/Volvo/Scania/Travego için 4 kanallı HRTF 3D hoparlör + taban subwoofer, GPU hızlandırmalı dalgalı ilerleme çubuğu, aktif Karıştır/Tekrarla ve şarkı geçişinde sabit ses seviyesi\n• 🎨 Özel Duvar Kağıdı & Far/Saat Duyarlı Otomatik Gece Modu: 6 yeni BusPlay ipek ışık dalgası teması, 2K özel duvar kağıdı yükleme, otomatik netleştirme, 4 çerçeve oturtma modu ve ETS2 saat + far duyarlı gece modu\n• 🧭 Akıllı Sefer & Duraklatma Korumalı GPS: Sefer uygulamasında yakın şehir önceliği, 2 dk ESC duraklatmasında sıfır hatalı rota değişimi ve canlı önizlemeli Yenilikler Sihirbazı"
 }
