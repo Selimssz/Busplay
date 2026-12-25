@@ -1,9 +1,9 @@
 {
-  "version": "1.1.5.2-beta.2",
-  "title": "BusPlay v1.1.5 Beta 2 — Sabit 60 FPS MAN 2027 & Volvo 9700 Hayalet Ekran",
+  "version": "1.1.5.3-beta.3",
+  "title": "BusPlay v1.1.5 Beta 3 — Gerçek 60 FPS MAN/Volvo Arka Plan Motoru, 60 Hz Telemetri & Tam Oturan Uygulama Penceresi",
   "releaseDate": "2026-12-25",
   "mandatory": false,
-  "sha256": "7A4D971DFE2D10A190ED3A826944BB538E2224C2EA06FA148F347A8FF0D484A5",
+  "sha256": "CCB19F9CEBB58653CFA2FA21F4127A94B562B1227141B289D274B070C832DAF9",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.5 Beta 2 – Sabit 60 FPS MAN 2027 & Volvo 9700 Hayalet Ekran Güncellemesi:\n• 🦁 Sabit 60 FPS MAN Lion's Coach 2027 Hayalet Ekran: Sürüşte ve park halinde 30 FPS düşüşü kaldırıldı; tüm kadranlar, açılış/kapanış ve sayfa geçişleri sürekli sabit 60 FPS (16 ms) akıcılığında çalışır\n• 🚌 Sabit 60 FPS Volvo 9700 Hayalet Ekran: Volvo 9700 dijital gösterge yakalama ve telemetri akışı sürekli 60 FPS olarak sabitlendi\n• ⚡ DX11 & OpenGL 14 ms Doku Akışı: Native eklentide hayalet ekran doku kapısı 14 ms'ye ayarlanarak 60 FPS kare atlaması önlendi\n• 🔄 Akıllı Beta Sürüm Güncelleme: 1.1.5 kullanıcıları otomatik olarak 1.1.5 Beta 2 (1.1.5.2) güncellemesini sorunsuz alır"
+  "notes": "BusPlay v1.1.5 Beta 3 Güncellemesi:\n• 🦁 Gerçek 60 FPS MAN 2027 & Volvo 9700 Hayalet Ekran Motoru: WPF DispatcherTimer (~25-32 FPS yuvarlama sınırı) kaldırıldı; 1 ms hassasiyetli ayrı 60 FPS arka plan yakalama iş parçacığına (BusPlayClusterMirror60) geçildi\n• ⚡ 60 Hz Canlı Telemetri & Özgür 60 FPS: Hızlanma sırasında kadranların takılmasını önlemek için telemetri 60 Hz'e (16 ms) çıkarıldı; araç dururken 15 FPS düşüşü ve man-cluster.html yapay FPS sınırı kaldırıldı\n• 📱 Tam Oturan Uygulama Penceresi: YouTube Music, YouTube, Spotify ve Discord pencereleri iPad çerçevesine tam oturacak şekilde kenar boşlukları, 28px oval köşe kırpması ve alt-piksel hizalaması düzeltildi"
 }
