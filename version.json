@@ -1,9 +1,9 @@
 {
-  "version": "1.1.5.3-beta.3",
-  "title": "BusPlay v1.1.5 Beta 3 — Gerçek 60 FPS MAN/Volvo Arka Plan Motoru, 60 Hz Telemetri & Tam Oturan Uygulama Penceresi",
+  "version": "1.1.5.4-beta.4",
+  "title": "BusPlay v1.1.5 Beta 4 — MAN 60 FPS Dalgalanma, 4'lü/GPS Kasma & Şarkı Değişim Ses Düzeltmesi",
   "releaseDate": "2026-12-25",
   "mandatory": false,
-  "sha256": "CCB19F9CEBB58653CFA2FA21F4127A94B562B1227141B289D274B070C832DAF9",
+  "sha256": "A3F6E28E46BA66741EC823FC66A52E0627B398E826969DCF59FF57A58EA4C6E5",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.5 Beta 3 Güncellemesi:\n• 🦁 Gerçek 60 FPS MAN 2027 & Volvo 9700 Hayalet Ekran Motoru: WPF DispatcherTimer (~25-32 FPS yuvarlama sınırı) kaldırıldı; 1 ms hassasiyetli ayrı 60 FPS arka plan yakalama iş parçacığına (BusPlayClusterMirror60) geçildi\n• ⚡ 60 Hz Canlı Telemetri & Özgür 60 FPS: Hızlanma sırasında kadranların takılmasını önlemek için telemetri 60 Hz'e (16 ms) çıkarıldı; araç dururken 15 FPS düşüşü ve man-cluster.html yapay FPS sınırı kaldırıldı\n• 📱 Tam Oturan Uygulama Penceresi: YouTube Music, YouTube, Spotify ve Discord pencereleri iPad çerçevesine tam oturacak şekilde kenar boşlukları, 28px oval köşe kırpması ve alt-piksel hizalaması düzeltildi"
+  "notes": "BusPlay v1.1.5 Beta 4 Güncellemesi:\n• 🦁 MAN 2027 & Volvo 9700 Dalgalı Kasma Düzeltmesi: Hayalet ekran yakalama iş parçacığı önceliği BelowNormal + minimum 4 ms nefes payıyla dengelenerek 'kasıyor → düzeliyor' UI thread boğulması giderildi\n• ⚠️ 4'lü (Dörtlü) & Sinyal Kasma Düzeltmesi: MAN kadran sinyal yaylarındaki ağır çift SVG drop-shadow filtresi kaldırılarak dururken 4'lü yakınca oluşan kasma tamamen çözüldü\n• 🗺️ MAN Tam Ekran GPS Akıcılığı: Tam ekran GPS (G tuşu) açıkken arkada gizli kalan MAN kadran ve canvas çizimleri duraklatılarak tüm GPU gücü haritaya ayrıldı\n• 🔊 Şarkı Değişince Ses Kesilmesi Düzeltildi: YouTube / YouTube Music geçişindeki geçici sessize alma olaylarının kayıtlı sesi sıfırlaması engellendi ve WebAudio AudioContext otomatik uyandırma eklendi"
 }
