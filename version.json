@@ -1,9 +1,9 @@
 {
-  "version": "1.1.5",
-  "title": "BusPlay v1.1.5 — MAN 2027 Hayalet Ekran, OpenGL + DX11, Zero-FPS-Loss Engine & 3D Kabin Akustiği",
+  "version": "1.1.5.2-beta.2",
+  "title": "BusPlay v1.1.5 Beta 2 — Sabit 60 FPS MAN 2027 & Volvo 9700 Hayalet Ekran",
   "releaseDate": "2026-12-25",
   "mandatory": false,
-  "sha256": "B26D28BADD9FDBA8706CDA1AA0EFDFD2FBCE3AE81F43067D0977A5A95D832676",
+  "sha256": "7A4D971DFE2D10A190ED3A826944BB538E2224C2EA06FA148F347A8FF0D484A5",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.5 – MAN 2027 Hayalet Ekran, OpenGL + DX11, Zero-FPS-Loss Engine & 3D Kabin Akustiği Güncellemesi:\n• 🦁 MAN Lion's Coach 2027 Hayalet Ekran & Tam Ekran GPS: Gerçek 3D kokpit entegrasyonu, 60 FPS açılış/kapanış/sayfa geçiş animasyonları, G tuşu ile tam ekran GPS HUD ve kabin ışığında net kadranlar\n• ⚡ Zero-FPS-Loss Optimization Engine 1.0 & OpenGL + DX11: DirectX 11 yanında tam OpenGL desteği; ETS2 açıkken otomatik Performans Modu, -%66 telemetri IPC yükü, akıllı 30/60 FPS dengeleme ve gerçek zamanlı darboğaz profilleyici\n• 🔊 3D Otobüs Kabin Akustik Ses Sistemi & Yeni Müzik Widget'ı: MAN/Volvo/Scania/Travego için 4 kanallı HRTF 3D hoparlör + taban subwoofer, GPU hızlandırmalı dalgalı ilerleme çubuğu, aktif Karıştır/Tekrarla ve şarkı geçişinde sabit ses seviyesi\n• 🎨 Özel Duvar Kağıdı & Far/Saat Duyarlı Otomatik Gece Modu: 6 yeni BusPlay ipek ışık dalgası teması, 2K özel duvar kağıdı yükleme, otomatik netleştirme, 4 çerçeve oturtma modu ve ETS2 saat + far duyarlı gece modu\n• 🧭 Akıllı Sefer & Duraklatma Korumalı GPS: Sefer uygulamasında yakın şehir önceliği, 2 dk ESC duraklatmasında sıfır hatalı rota değişimi ve canlı önizlemeli Yenilikler Sihirbazı"
+  "notes": "BusPlay v1.1.5 Beta 2 – Sabit 60 FPS MAN 2027 & Volvo 9700 Hayalet Ekran Güncellemesi:\n• 🦁 Sabit 60 FPS MAN Lion's Coach 2027 Hayalet Ekran: Sürüşte ve park halinde 30 FPS düşüşü kaldırıldı; tüm kadranlar, açılış/kapanış ve sayfa geçişleri sürekli sabit 60 FPS (16 ms) akıcılığında çalışır\n• 🚌 Sabit 60 FPS Volvo 9700 Hayalet Ekran: Volvo 9700 dijital gösterge yakalama ve telemetri akışı sürekli 60 FPS olarak sabitlendi\n• ⚡ DX11 & OpenGL 14 ms Doku Akışı: Native eklentide hayalet ekran doku kapısı 14 ms'ye ayarlanarak 60 FPS kare atlaması önlendi\n• 🔄 Akıllı Beta Sürüm Güncelleme: 1.1.5 kullanıcıları otomatik olarak 1.1.5 Beta 2 (1.1.5.2) güncellemesini sorunsuz alır"
 }
