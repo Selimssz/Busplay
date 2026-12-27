@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" role="img" aria-label="BusPlay kapalı kaynaklı bir yazılımdır. Koşullar için LICENSE.txt dosyasına bak.">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;fill:#fff}
+.r{animation:in .7s ease-out both}@keyframes in{from{opacity:0;transform:translateX(-30px)}}
+.g{opacity:0;animation:g 3s ease-in-out infinite}@keyframes g{8%{opacity:1}22%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="68" rx="16" fill="#0f0f17"/><g class="r" style="animation-delay:0.0s"><rect x="8" y="8" width="884" height="52" rx="12" fill="#1b1b26"/><rect class="g" style="animation-delay:0.0s" x="8" y="8" width="884" height="52" rx="12" fill="#f59e0b" fill-opacity=".14" stroke="#f59e0b" stroke-width="2"/><text><tspan x="28" y="40">BusPlay kapalı kaynaklı bir yazılımdır. Koşullar için LICENSE.txt dosyasına bak.</tspan></text></g></svg>
