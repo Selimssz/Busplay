@@ -1,9 +1,9 @@
 {
-  "version": "1.1.6",
-  "title": "BusPlay v1.1.6 — Türkiye Haritası & 3D Otogarlar, Donanım Seviyesi FPS Optimizasyonu ve Gerçekçi 3D Cam Buğusu",
-  "releaseDate": "2026-12-26",
+  "version": "1.1.6.2-beta.2",
+  "title": "BusPlay v1.1.6 Beta 2 — Yeni Animasyonlu Araç Showroom, Apple iPadOS Ayarlar, Liquid Glass Açılış ve Hayalet Ekran Akıcılık Düzeltmesi",
+  "releaseDate": "2026-12-27",
   "mandatory": false,
-  "sha256": "C291E9FC98AAF8676C9B00DC7863DA7081FDC7D8D924AE54A40F7E35BEF96AD8",
+  "sha256": "E1F3AB54DEB83463C5DB8025741579AC5A9E4F995180389E7B8B9E4F610C9DF4",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.6 Güncellemesi:\n• ⚡ Donanım Seviyesi ETS2 FPS Optimizasyonu (FPS Sınırsız 60 / 90 FPS): Çift GPU sistemlerde harici ekran kartına (RTX / Radeon) doğrudan LUID sabitleme, asenkron 3-buffer DO_NOT_WAIT GPU yakalama, AVX2 SIMD ölçekleme, kilitsiz DX11 doku akışı, otomatik DeviceContext unhook ve sürüşte sıfır global fare kancası\n• 🗺️ GPS Yüksek FPS & 3D Ufuk Optimizasyonu: Otobüs arkasındaki dev şehir karolarını eleyen yakın düzlem frustum testi ve Vertex Shader erken ufuk kırpması ile görüntü kalitesinden ödün vermeden %80+ daha düşük GPU yükü\n• 🇹🇷 OyuncuyusBis Türkiye Haritası & 3D Otogarlar: Otomatik Türkiye harita modu algılama (kullanıcı onaylı harita hazırlama), gerçek 3D otogar/şehir binaları, Türkiye otogarları, çekici galerileri ve işçi bulma kurumları\n• ❄️ Gerçekçi 3D Cam Buğusu & Kademeli Klima Defrost: Travego 16 SHD birebir 3D kavisli cam buğu modeli (kadran sızıntısı giderildi), mikro su damlacığı dokusu, 30–50 sn gerçekçi kademeli buğu çözme ve online/Convoy ESC menüsünde tam ses susturma\n• 🎨 2K Özel Duvar Kağıdı Düzeltmesi: Büyük boyutlu PNG/JPG/WEBP özel arka planların siyah görünme ve kota sorunu giderildi; IndexedDB kalıcı kayıt ve Ayarlar'da canlı önizleme eklendi"
+  "notes": "BusPlay v1.1.6 Beta 2 Güncellemesi:\n• 🚌 Yeni Animasyonlu Araç Showroom & Canlı Telemetri: Hacimsel ışık aurası, perspektif ızgara zemin, hıza duyarlı hava akışı çizgileri, canlı far/fren/sinyal efektleri, 5 etkileşimli X-Ray teşhis noktası, çift halkalı Hız & Devir kadranı, dairesel Yolcu Konfor halkası ve dalgalı sıvı Yakıt deposu\n• ⚙️ Apple iPadOS 26 Tarzı Ayarlar Uygulaması: Spotlight tarzı anlık kategori arama çubuğu, yaylı iOS geçiş animasyonları, esneyen switch'ler ve cam kart tasarımı\n• ✨ Liquid Glass Açılış & iPhone SpringBoard Kilidi: Yeni BusPlay vektör logo + 3D parlak merhaba animasyonu ve ana ekran uygulamalarının iPhone gibi süzülerek açılması\n• ⚡ Volvo & MAN Hayalet Ekran Kasma Düzeltmesi: DX11 kadran akışı, EcoQoS/WGC/DPI optimizasyonları ve WebView2 otomatik başlatma kurtarma\n• 🪟 Mercedes Travego Buğu & Seferler Bakım: Mercedes Travego 16 cam buğu efekti geçici olarak kaldırıldı; Seferler ekranı yeni yolcu konfor sistemi hazırlanırken geçici olarak erişime kapatıldı"
 }
