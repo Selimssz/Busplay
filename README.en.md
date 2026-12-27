@@ -10,7 +10,7 @@ A CarPlay-style in-cab journey assistant for Euro Truck Simulator 2
 
 [🇹🇷 Türkçe](README.md) · **🇬🇧 English**
 
-[![Release](https://img.shields.io/github/v/release/Selimssz/Busplay?style=for-the-badge&color=a855f7&label=Release)](https://github.com/Selimssz/Busplay/releases/latest)
+[![Release](https://img.shields.io/github/v/release/Selimssz/Busplay?style=for-the-badge&color=a855f7&label=Release&cacheSeconds=3600)](https://github.com/Selimssz/Busplay/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Selimssz/Busplay/total?style=for-the-badge&color=e11d48&label=Downloads)](https://github.com/Selimssz/Busplay/releases)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Wv53ZEhAGc)
 [![Web](https://img.shields.io/badge/Web-busplay.fun-111111?style=for-the-badge)](https://busplay.fun/)
