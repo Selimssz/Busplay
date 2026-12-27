@@ -14,33 +14,27 @@ Euro Truck Simulator 2 için CarPlay tarzı kabin içi yolculuk asistanı
 <a href="https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe"><img src="assets/btn-download-tr.svg" alt="WINDOWS: Hemen İndir" width="200"></a>
 <a href="https://discord.gg/Wv53ZEhAGc"><img src="assets/btn-discord-tr.svg" alt="DISCORD: Sunucuya Katıl" width="200"></a>
 <a href="https://busplay.fun/"><img src="assets/btn-web.svg" alt="WEB: busplay.fun" width="200"></a>
+<a href="https://github.com/Selimssz/Busplay/releases"><img src="assets/btn-downloads-tr.svg" alt="Downloads" width="200"></a>
 
 
 </div>
 
-## 🆕 v1.1.7 ile gelenler
+## <img src="assets/h-tr-new.svg" alt="🆕 v1.1.7 Beta 3 ile gelenler" width="100%">
 
+<!--new-start-->
 - 🇹🇷 **OyuncuyusBis Türkiye haritası:** harita modu otomatik algılanıyor, güncelleme uyarısı anında çıkıyor
 - 🌉 **Daha net haritalar:** 3D üst geçit ve viyadükler, temiz otoyol katılımları
 - 📷 **EDS uyarısı ve tabelalar:** trafik cezaları açıkken hız sınırı aşılırsa 500 m kala uyarı, otoyol tabelaları ve trafik ışıkları
 - ⛽ **Tesis ikonları:** yan yana benzinlik ve tamirhane tek kartta, otogar ve HGS ayrımı
 - 📻 **Yeni radyo motoru:** 24 canlı kanal için yerel akış motoru
 - ✨ **Daha akıcı:** 60 FPS açılış animasyonu ve Online Konvoy 2.0
+<!--new-end-->
 
-## ✨ Özellikler
+## <img src="assets/h-tr-2.svg" alt="✨ Özellikler" width="100%">
 
-| Bölüm | Neler var |
-|---|---|
-| **🏠 Ana ekran** | 3 sayfa, canlı widget’lar ve düzenleme modu |
-| **🧭 Haritalar** | ETS2 ile senkron GPS ve rota |
-| **🎵 Medya** | YouTube Music, Spotify, YouTube ve canlı radyo |
-| **📞 Telefon** | Bluetooth bağlantısı, klavye, kişiler, son aramalar ve mesajlar |
-| **🌦️ Hava durumu** | Oyundaki konuma göre saatlik ve 7 günlük tahmin |
-| **🛍️ BusPlay Store** | Uygulamaları tek dokunuşla ekle veya kaldır |
-| **🎨 Kişiselleştirme** | Liquid Glass şeffaflığı, hazır ve özel duvar kağıtları |
-| **📱 3D Kabin iPad** | Oyundaki tablete 30 / 60 / 90 FPS canlı yansıtma |
+<img src="assets/card-tr-1.svg" alt="🏠 Ana ekran: 3 sayfa, canlı widget’lar ve düzenleme modu · 🧭 Haritalar: ETS2 ile senkron GPS ve rota · 🎵 Medya: YouTube Music, Spotify, YouTube ve canlı radyo · 📞 Telefon: Bluetooth bağlantısı, klavye, kişiler, son aramalar ve mesajlar · 🌦️ Hava durumu: Oyundaki konuma göre saatlik ve 7 günlük tahmin · 🛍️ BusPlay Store: Uygulamaları tek dokunuşla ekle veya kaldır · 🎨 Kişiselleştirme: Liquid Glass şeffaflığı, hazır ve özel duvar kağıtları · 📱 3D Kabin iPad: Oyundaki tablete 30 / 60 / 90 FPS canlı yansıtma" width="100%">
 
-## 🎬 BusPlay iş başında
+## <img src="assets/h-tr-3.svg" alt="🎬 BusPlay iş başında" width="100%">
 
 ### 🏠 Ana ekran
 
@@ -84,7 +78,7 @@ BusPlay Store’da uygulamalar açılıp kaldırılabiliyor. Hava durumunda saat
 
 <div align="center"><img src="assets/clip-store-weather.webp" alt="BusPlay: Store ve 🌦️ hava durumu" width="100%"></div>
 
-## 🚍 MAN ve Volvo’ya özel
+## <img src="assets/h-tr-4.svg" alt="🚍 MAN ve Volvo’ya özel" width="100%">
 
 MAN ve Volvo’da BusPlay yalnızca tablette kalmıyor, sürücü göstergesine de yansıyor.
 
@@ -96,12 +90,7 @@ Açılışta göstergede MAN ve BusPlay logoları birlikte beliriyor, tablette �
 
 #### MAN hayalet ekran widget’ları
 
-| Widget | Ne gösteriyor |
-|---|---|
-| 🎵 Medya | Çalan parça ve hareketli görsel |
-| 🧭 Navigasyon | Harita, otogar ve kalan mesafe alanı |
-| 🚌 Araç | Otobüs üzerinde 5 teşhis noktası |
-| 📊 Sabit göstergeler | Hız, devir, vites, su ve yağ sıcaklığı, yakıt, AdBlue |
+<img src="assets/card-tr-2.svg" alt="🎵 Medya: Çalan parça ve hareketli görsel · 🧭 Navigasyon: Harita, otogar ve kalan mesafe alanı · 🚌 Araç: Otobüs üzerinde 5 teşhis noktası · 📊 Sabit göstergeler: Hız, devir, vites, su ve yağ sıcaklığı, yakıt, AdBlue" width="100%">
 
 <div align="center"><img src="assets/clip-man-widgets.webp" alt="MAN widgets" width="100%"></div>
 
@@ -113,19 +102,13 @@ Göstergede Volvo logosuyla açılıyor ve 3D GPS doğrudan sürücünün önün
 
 #### Volvo hayalet ekran widget’ları
 
-| Widget | Ne gösteriyor |
-|---|---|
-| 🎵 Medya | Çalan içeriğin kapak görseli |
-| 🚌 Araç | Otobüs çizimi ve durum listesi |
-| 🧭 Harita | Göstergenin ortasında GPS |
-| 🗺️ Tam ekran 3D GPS | Tüm göstergeyi kaplayan harita, hız ve çalan parça |
-| 📊 Sabit göstergeler | Hız, devir, vites, su ve yağ sıcaklığı, yakıt, AdBlue |
+<img src="assets/card-tr-3.svg" alt="🎵 Medya: Çalan içeriğin kapak görseli · 🚌 Araç: Otobüs çizimi ve durum listesi · 🧭 Harita: Göstergenin ortasında GPS · 🗺️ Tam ekran 3D GPS: Tüm göstergeyi kaplayan harita, hız ve çalan parça · 📊 Sabit göstergeler: Hız, devir, vites, su ve yağ sıcaklığı, yakıt, AdBlue" width="100%">
 
 <div align="center"><img src="assets/clip-volvo-widgets.webp" alt="Volvo widgets" width="100%"></div>
 
 **Ortak iyileştirmeler:** 60 Hz VSync, araç değiştirme ve motor kapatma düzeltmeleri.
 
-## 📸 Kabinin içinde
+## <img src="assets/h-tr-5.svg" alt="📸 Kabinin içinde" width="100%">
 
 <table>
 <tr>
@@ -138,30 +121,26 @@ Göstergede Volvo logosuyla açılıyor ve 3D GPS doğrudan sürücünün önün
 </tr>
 </table>
 
-## 🚌 Desteklenen otobüsler
+## <img src="assets/h-tr-6.svg" alt="🚌 Desteklenen otobüsler" width="100%">
 
-| Otobüs | Kaynak |
-|---|---|
-| Mercedes-Benz Travego 16 SHD | OyuncuyusBis |
-| Mercedes-Benz Travego Special 15 | OyuncuyusBis |
-| Scania Touring | Coaches DLC |
-| MAN Lion’s Coach 2024 | Coaches DLC |
-| Volvo 9700 | Coaches DLC |
+<img src="assets/card-tr-4.svg" alt="Mercedes-Benz Travego 16 SHD: OyuncuyusBis · Mercedes-Benz Travego Special 15: OyuncuyusBis · Scania Touring: Coaches DLC · MAN Lion’s Coach 2024: Coaches DLC · Volvo 9700: Coaches DLC" width="100%">
 
-## 🚀 Kurulum
+## <img src="assets/h-tr-7.svg" alt="🚀 Kurulum" width="100%">
 
-1. [BusPlaySetup.exe](https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe) dosyasını indirip çalıştır.
-2. BusPlay’i aç, **Ayarlar → 3D Kabin iPad** bölümünden eklentiyi ve kabin modunu kur.
-3. ETS2’yi başlat; GPS ve telemetri bağlantısı ekranda görünür.
+<img src="assets/card-tr-7.svg" alt="1. BusPlaySetup.exe dosyasını indirip çalıştır. · 2. BusPlay’i aç, Ayarlar → 3D Kabin iPad bölümünden eklentiyi ve kabin modunu kur. · 3. ETS2’yi başlat; GPS ve telemetri bağlantısı ekranda görünür. · Gereksinimler: Windows ve Euro Truck Simulator 2. Bazı otobüsler için ilgili DLC veya mod gerekir." width="100%">
 
-**Gereksinimler:** Windows ve Euro Truck Simulator 2. Bazı otobüsler için ilgili DLC veya mod gerekir.
+<p align="center"><a href="https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe">⬇️ <b>BusPlaySetup.exe</b></a></p>
 
-## 🤝 Topluluk ve sponsor
+## <img src="assets/h-tr-8.svg" alt="🤝 Topluluk ve sponsor" width="100%">
 
-Güncellemeler ve destek için [Discord](https://discord.gg/Wv53ZEhAGc)’a katıl. Resmi sponsorumuz **[Primus Hosting](https://primusnetwork.net.tr)**; desteği için teşekkürler.
+<img src="assets/card-tr-6.svg" alt="Discord: Güncellemeler ve destek · Primus Hosting: Resmi sponsorumuz; desteği için teşekkürler" width="100%">
 
-## 📄 Lisans
+<p align="center"><a href="https://discord.gg/Wv53ZEhAGc"><b>Discord</b></a> · <a href="https://primusnetwork.net.tr"><b>Primus Hosting</b></a></p>
 
-BusPlay kapalı kaynaklı bir yazılımdır. Koşullar için [LICENSE.txt](LICENSE.txt) dosyasına bak.
+## <img src="assets/h-tr-9.svg" alt="📄 Lisans" width="100%">
+
+<img src="assets/card-tr-5.svg" alt="BusPlay kapalı kaynaklı bir yazılımdır. Koşullar için LICENSE.txt dosyasına bak." width="100%">
+
+<p align="center"><a href="LICENSE.txt"><b>LICENSE.txt</b></a></p>
 
 <sub>Euro Truck Simulator 2, SCS Software’in; CarPlay ve iPad, Apple Inc.’in markalarıdır. Diğer hizmet ve araç adları sahiplerine aittir. BusPlay bu şirketlerle bağlantılı değildir ve onlar tarafından onaylanmamıştır.</sub>
