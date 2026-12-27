@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" role="img" aria-label="✨ Features">
-<style>text{font:700 26px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}
-.l{animation:m 3.5s ease-in-out infinite}@keyframes m{0%{transform:translateX(-220px)}100%{transform:translateX(900px)}}
-.t{animation:i .9s ease-out both}@keyframes i{from{opacity:0;transform:translateX(-18px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><linearGradient id="g"><stop offset="0" stop-color="#e11d48" stop-opacity="0"/><stop offset=".5" stop-color="#e11d48"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></linearGradient><clipPath id="k"><rect width="900" height="60" rx="14"/></clipPath></defs>
-<g clip-path="url(#k)"><rect width="900" height="60" fill="#14141c"/><rect width="7" height="60" fill="#e11d48"/><rect class="l" y="56" width="220" height="4" fill="url(#g)"/></g>
-<text class="t" x="28" y="39">✨ Features</text></svg>
