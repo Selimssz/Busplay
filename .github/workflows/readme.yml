@@ -1,0 +1,89 @@
+name: README otomatik guncelle
+
+on:
+  push:
+    branches: [main]
+    paths: [version.json, .github/workflows/readme.yml]
+  release:
+    types: [published]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: readme
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Surum, indirme sayisi ve yenilikler
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re, urllib.request
+
+          def edit(path, fn):
+              if os.path.exists(path):
+                  old = open(path, encoding="utf-8").read()
+                  new = fn(old)
+                  if new != old:
+                      open(path, "w", encoding="utf-8").write(new)
+
+          def card(path, value):
+              edit(path, lambda s: re.sub(r'(<text x="68" y="41"[^>]*>)[^<]*', lambda m: m[1] + value, s))
+
+          data = json.load(open("version.json", encoding="utf-8"))
+          found = re.search(r"v(\d+(?:\.\d+)+(?: Beta \d+)?)", data.get("title", ""))
+          ver = found[1] if found else data["version"]
+
+          bullets = []
+          for line in data.get("notes", "").splitlines():
+              if line.strip().startswith("•"):
+                  text = line.strip().lstrip("• ").split(";")[0].replace("<", "&lt;")
+                  head, sep, rest = text.partition(":")
+                  bullets.append(f"- **{head}:**{rest}" if sep else f"- {text}")
+
+          for lang in ("tr", "en"):
+              card(f"assets/btn-version-{lang}.svg", ver)
+              title = f"🆕 v{ver} ile gelenler" if lang == "tr" else f"🆕 New in v{ver}"
+              edit(f"assets/h-{lang}-new.svg", lambda s: re.sub(r"🆕 [^<\"]+", title, s))
+              readme = "README.md" if lang == "tr" else "README.en.md"
+              if lang == "tr":
+                  body = "\n".join(bullets)
+              else:
+                  url = f"https://github.com/{os.environ['REPO']}/releases/latest"
+                  body = f"See the [release notes for v{ver}]({url}) (in Turkish)."
+              def fill(s):
+                  s = re.sub(r'(alt=")🆕 [^"]+', lambda m: m[1] + title, s)
+                  if bullets:
+                      s = re.sub(r"(<!--new-start-->\n).*?(\n<!--new-end-->)", lambda m: m[1] + body + m[2], s, flags=re.S)
+                  return s
+              edit(readme, fill)
+
+          total, page = 0, 1
+          while True:
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{os.environ['REPO']}/releases?per_page=100&page={page}",
+                  headers={"Authorization": "Bearer " + os.environ["TOKEN"]})
+              releases = json.load(urllib.request.urlopen(req))
+              total += sum(a["download_count"] for r in releases for a in r["assets"] if a["name"].endswith(".exe"))
+              if len(releases) < 100:
+                  break
+              page += 1
+          for lang in ("tr", "en"):
+              card(f"assets/btn-downloads-{lang}.svg", f"{total:,}".replace(",", "." if lang == "tr" else ","))
+          EOF
+      - name: Degisiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.en.md assets
+          git diff --cached --quiet || (git commit -m "README otomatik guncellendi" && git push)
