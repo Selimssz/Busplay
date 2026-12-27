@@ -1,142 +1,102 @@
 <div align="center">
 
-<img src="assets/busplay-banner.png" alt="BusPlay — otobüs simülasyonu için akıllı navigasyon" width="100%">
+<img src="assets/busplay-intro.webp" alt="BusPlay açılış animasyonu: logo ve merhaba" width="100%">
 
-# 🚌 BusPlay
+# BusPlay
 
-### ETS2 için otobüs içi navigasyon ve yolculuk deneyimi
+### Otobüsün için her şey tek ekranda
 
-**In-cab navigation and journey experience for bus simulation.**
+Euro Truck Simulator 2 için CarPlay tarzı kabin içi yolculuk asistanı
 
-[🇹🇷 Türkçe](#türkçe) · [🇬🇧 English](#english)
+**🇹🇷 Türkçe** · [🇬🇧 English](README.en.md)
 
-[![Latest release](https://img.shields.io/github/v/release/Selimssz/Busplay?style=for-the-badge&color=ff7a1a)](https://github.com/Selimssz/Busplay/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Selimssz/Busplay/total?style=for-the-badge&color=171717)](https://github.com/Selimssz/Busplay/releases)
-[![License](https://img.shields.io/badge/license-Proprietary-orange?style=for-the-badge)](LICENSE.txt)
+[![Release](https://img.shields.io/github/v/release/Selimssz/Busplay?style=for-the-badge&color=a855f7&label=S%C3%BCr%C3%BCm)](https://github.com/Selimssz/Busplay/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Selimssz/Busplay/total?style=for-the-badge&color=e11d48&label=%C4%B0ndirme)](https://github.com/Selimssz/Busplay/releases)
+[![Discord](https://img.shields.io/badge/Discord-Kat%C4%B1l-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Wv53ZEhAGc)
+[![Web](https://img.shields.io/badge/Web-busplay.fun-111111?style=for-the-badge)](https://busplay.fun/)
 
-[⬇️ Download / İndir](https://github.com/Selimssz/Busplay/releases/latest) ·
-[🌐 busplay.fun](https://busplay.fun/) ·
-[📦 Releases](https://github.com/Selimssz/Busplay/releases)
+### [⬇️ BusPlay’i indir](https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe)
+
+<img src="assets/busplay-tour.webp" alt="BusPlay ekran turu" width="100%">
 
 </div>
 
----
+## 🆕 v1.1.6 Beta 3 ile gelenler
 
-## Türkçe
+- 🗺️ **Daha akıcı GPS:** Haritaya girerken yaşanan FPS düşüşünü gidermek için arka planda hazırlanan GPS motoru
+- ⚡ **MAN ve Volvo hayalet ekranları:** 60 Hz VSync, araç değiştirme ve motor kapatma düzeltmeleri
+- 📻 **Radyo Stüdyosu 3.0:** Sürüklenebilir FM cetveli, canlı spektrum ve M1–M6 hafıza tuşları
+- ✨ **Açılış animasyonu:** BusPlay logosu, ardından “merhaba” ve iPhone tarzı uygulama girişi
 
-BusPlay, **Euro Truck Simulator 2** ve otobüs simülasyonu için geliştirilmiş Windows uygulamasıdır. GPS navigasyonu, oyun telemetrisi ve araç içi ekran deneyimini tek yerde buluşturur.
+**v1.1.6 serisinde ayrıca:** animasyonlu Araç ekranı (5 teşhis noktası ve canlı göstergeler), iPadOS tarzı Ayarlar, OyuncuyusBis Türkiye haritası desteği ve 3D otogarlar.
 
-### BusPlay’den görüntüler
+## ✨ Özellikler
+
+| Bölüm | Neler var |
+|---|---|
+| **🏠 Ana ekran** | 3 sayfa, canlı widget’lar ve düzenleme modu |
+| **🧭 Haritalar** | ETS2 ile senkron GPS ve rota |
+| **🎵 Medya** | YouTube Music, Spotify, YouTube ve canlı radyo |
+| **📞 Telefon** | Bluetooth bağlantısı, klavye, kişiler, son aramalar ve mesajlar |
+| **🌦️ Hava durumu** | Oyundaki konuma göre saatlik ve 7 günlük tahmin |
+| **🛍️ BusPlay Store** | Uygulamaları tek dokunuşla ekle veya kaldır |
+| **🎨 Kişiselleştirme** | Liquid Glass şeffaflığı, hazır ve özel duvar kağıtları |
+| **📱 3D Kabin iPad** | Oyundaki tablete 30 / 60 / 90 FPS canlı yansıtma |
+
+## 📸 Ekran görüntüleri
 
 <table>
 <tr>
-<td width="50%"><img src="assets/in-cab-navigation.webp" alt="Otobüs kabininde BusPlay navigasyon ekranı" width="100%"></td>
-<td width="50%"><img src="assets/busplay-home.webp" alt="BusPlay ana ekranı ve uygulama kısayolları" width="100%"></td>
+<td width="50%" align="center"><img src="assets/screen-home-widgets.webp" alt="Widget sayfası" width="100%"><br><b>Widget sayfası</b></td>
+<td width="50%" align="center"><img src="assets/screen-home-apps.webp" alt="Uygulamalar" width="100%"><br><b>Uygulamalar</b></td>
 </tr>
-<tr><td align="center"><b>Kabin içi navigasyon</b></td><td align="center"><b>BusPlay ana ekranı</b></td></tr>
 <tr>
-<td width="50%"><img src="assets/busplay-dashboard.webp" alt="Yolculuk ve araç bilgilerini gösteren BusPlay paneli" width="100%"></td>
-<td width="50%"><img src="assets/volvo-dashboard-gps.webp" alt="Volvo gösterge ekranında 3D GPS" width="100%"></td>
+<td width="50%" align="center"><img src="assets/screen-radio.webp" alt="Radyo" width="100%"><br><b>Radyo</b></td>
+<td width="50%" align="center"><img src="assets/screen-weather.webp" alt="Hava durumu" width="100%"><br><b>Hava durumu</b></td>
 </tr>
-<tr><td align="center"><b>Yolculuk paneli</b></td><td align="center"><b>Gösterge ekranında 3D GPS</b></td></tr>
 <tr>
-<td width="50%"><img src="assets/phone-integration.webp" alt="BusPlay telefon ve Bluetooth bağlantı arayüzü" width="100%"></td>
-<td width="50%"><img src="assets/in-cab-media.webp" alt="Otobüs kabininde medya arayüzü" width="100%"></td>
+<td width="50%" align="center"><img src="assets/screen-phone.webp" alt="Telefon" width="100%"><br><b>Telefon</b></td>
+<td width="50%" align="center"><img src="assets/screen-wallpapers.webp" alt="Görünüm ve duvar kağıtları" width="100%"><br><b>Görünüm ve duvar kağıtları</b></td>
 </tr>
-<tr><td align="center"><b>Telefon ve Bluetooth</b></td><td align="center"><b>Kabin içi medya</b></td></tr>
 </table>
 
-### Öne çıkanlar
-
-- Oyun verileriyle senkronize GPS ve rota görünümü
-- Araç, sefer, hava durumu ve müzik bilgileri için kabin paneli
-- Telefon, kişiler, son aramalar ve Bluetooth ses kontrolleri
-- Volvo ve MAN dâhil desteklenen araçlarda gösterge ekranı deneyimi
-- Radyo, medya ve otobüs içi ekran özellikleri
-
-### Son sürüm — v1.1.6 Beta 3
-
-- GPS ekranına geçerken yaşanan kare düşüşlerini azaltan performans iyileştirmeleri
-- MAN ve Volvo hayalet ekranları için 60 Hz VSync ve araç değiştirme düzeltmeleri
-- Yeni DAB+/FM Radyo Stüdyosu 3.0 ve yayın iyileştirmeleri
-
-[**BusPlaySetup.exe dosyasını indir**](https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe) ·
-[**v1.1.6 Beta 3 sürüm notları**](https://github.com/Selimssz/Busplay/releases/tag/v1.1.6-beta.3)
-
-### Kurulum
-
-1. [Son sürüm sayfasını aç](https://github.com/Selimssz/Busplay/releases/latest).
-2. BusPlaySetup.exe dosyasını indirip çalıştır.
-3. Kurulum tamamlanınca BusPlay’i aç ve ETS2 bağlantısını yapılandır.
-
-**Sistem:** Windows · ETS2 telemetri özellikleri için Euro Truck Simulator 2 gerekir.
-
-### Lisans
-
-BusPlay kapalı kaynaklı bir yazılımdır. Kullanım ve dağıtım koşulları için [LICENSE.txt](LICENSE.txt) dosyasına bakın.
-
----
-
-## English
-
-BusPlay is a Windows app for **Euro Truck Simulator 2** and bus simulation. It brings GPS navigation, simulator telemetry, and an in-cab display experience together.
-
-### BusPlay in screenshots
+### Kabinin içinde
 
 <table>
 <tr>
-<td width="50%"><img src="assets/in-cab-navigation.webp" alt="BusPlay navigation displayed inside a coach cab" width="100%"></td>
-<td width="50%"><img src="assets/busplay-home.webp" alt="BusPlay home screen and app shortcuts" width="100%"></td>
+<td width="50%" align="center"><img src="assets/in-cab-navigation.webp" alt="Kabin içi navigasyon" width="100%"><br><b>Kabin içi navigasyon</b></td>
+<td width="50%" align="center"><img src="assets/volvo-dashboard-gps.webp" alt="Volvo göstergesinde 3D GPS" width="100%"><br><b>Volvo göstergesinde 3D GPS</b></td>
 </tr>
-<tr><td align="center"><b>In-cab navigation</b></td><td align="center"><b>BusPlay home screen</b></td></tr>
 <tr>
-<td width="50%"><img src="assets/busplay-dashboard.webp" alt="BusPlay dashboard with journey and vehicle information" width="100%"></td>
-<td width="50%"><img src="assets/volvo-dashboard-gps.webp" alt="3D GPS on a Volvo instrument display" width="100%"></td>
+<td width="50%" align="center"><img src="assets/in-cab-media.webp" alt="Kabin içi medya" width="100%"><br><b>Kabin içi medya</b></td>
+<td width="50%" align="center"><img src="assets/screen-cabin-ipad.webp" alt="3D Kabin iPad ayarları" width="100%"><br><b>3D Kabin iPad ayarları</b></td>
 </tr>
-<tr><td align="center"><b>Journey dashboard</b></td><td align="center"><b>3D GPS instrument display</b></td></tr>
-<tr>
-<td width="50%"><img src="assets/phone-integration.webp" alt="BusPlay phone and Bluetooth interface" width="100%"></td>
-<td width="50%"><img src="assets/in-cab-media.webp" alt="Media interface inside the coach cab" width="100%"></td>
-</tr>
-<tr><td align="center"><b>Phone and Bluetooth</b></td><td align="center"><b>In-cab media</b></td></tr>
 </table>
 
-### Highlights
+## 🚌 Desteklenen otobüsler
 
-- GPS and route display synchronized with simulator data
-- In-cab dashboard for vehicle, journey, weather, and music information
-- Phone, contacts, recent calls, and Bluetooth audio controls
-- Instrument display experience for supported vehicles, including Volvo and MAN
-- Radio, media, and in-cab display features
+| Otobüs | Kaynak |
+|---|---|
+| Mercedes-Benz Travego 16 SHD | OyuncuyusBis |
+| Mercedes-Benz Travego Special 15 | OyuncuyusBis |
+| Scania Touring | Coaches DLC |
+| MAN Lion’s Coach 2024 | Coaches DLC |
+| Volvo 9700 | Coaches DLC |
 
-### Latest release — v1.1.6 Beta 3
+## 🚀 Kurulum
 
-- Performance improvements to reduce frame drops when opening GPS
-- 60 Hz VSync and vehicle-switching fixes for MAN and Volvo ghost displays
-- New DAB+/FM Radio Studio 3.0 and broadcast improvements
+1. [BusPlaySetup.exe](https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe) dosyasını indirip çalıştır.
+2. BusPlay’i aç, **Ayarlar → 3D Kabin iPad** bölümünden eklentiyi ve kabin modunu kur.
+3. ETS2’yi başlat; GPS ve telemetri bağlantısı ekranda görünür.
 
-[**Download BusPlaySetup.exe**](https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe) ·
-[**v1.1.6 Beta 3 release notes**](https://github.com/Selimssz/Busplay/releases/tag/v1.1.6-beta.3)
+**Gereksinimler:** Windows ve Euro Truck Simulator 2. Bazı otobüsler için ilgili DLC veya mod gerekir.
 
-### Installation
+## 🤝 Topluluk ve sponsor
 
-1. Open the [latest release page](https://github.com/Selimssz/Busplay/releases/latest).
-2. Download and run BusPlaySetup.exe.
-3. Launch BusPlay and configure the ETS2 connection.
+Güncellemeler ve destek için [Discord](https://discord.gg/Wv53ZEhAGc)’a katıl. Resmi sponsorumuz **[Primus Hosting](https://primusnetwork.net.tr)**; desteği için teşekkürler.
 
-**System:** Windows · Euro Truck Simulator 2 is required for ETS2 telemetry features.
+## 📄 Lisans
 
-### License
+BusPlay kapalı kaynaklı bir yazılımdır. Koşullar için [LICENSE.txt](LICENSE.txt) dosyasına bak.
 
-BusPlay is proprietary, closed-source software. See [LICENSE.txt](LICENSE.txt) for the terms of use and distribution.
-
----
-
-<div align="center">
-
-[🌐 Official website](https://busplay.fun/) · [📦 All releases](https://github.com/Selimssz/Busplay/releases)
-
-**BUSPLAY — The road, reimagined.**  
-*Yolculuğun yeni deneyimi. 🚌*
-
-</div>
+<sub>Euro Truck Simulator 2, SCS Software’in; CarPlay ve iPad, Apple Inc.’in markalarıdır. Diğer hizmet ve araç adları sahiplerine aittir. BusPlay bu şirketlerle bağlantılı değildir ve onlar tarafından onaylanmamıştır.</sub>

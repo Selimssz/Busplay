@@ -1,0 +1,104 @@
+<div align="center">
+
+<img src="assets/busplay-intro.webp" alt="BusPlay startup animation: the logo and merhaba" width="100%">
+
+# BusPlay
+
+### Everything for your bus on one screen
+
+A CarPlay-style in-cab journey assistant for Euro Truck Simulator 2
+
+[🇹🇷 Türkçe](README.md) · **🇬🇧 English**
+
+[![Release](https://img.shields.io/github/v/release/Selimssz/Busplay?style=for-the-badge&color=a855f7&label=Release)](https://github.com/Selimssz/Busplay/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Selimssz/Busplay/total?style=for-the-badge&color=e11d48&label=Downloads)](https://github.com/Selimssz/Busplay/releases)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Wv53ZEhAGc)
+[![Web](https://img.shields.io/badge/Web-busplay.fun-111111?style=for-the-badge)](https://busplay.fun/)
+
+### [⬇️ Download BusPlay](https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe)
+
+<img src="assets/busplay-tour.webp" alt="BusPlay screen tour" width="100%">
+
+</div>
+
+## 🆕 New in v1.1.6 Beta 3
+
+- 🗺️ **Smoother GPS:** the GPS engine warms up in the background to remove the FPS drop when opening the map
+- ⚡ **MAN and Volvo ghost displays:** 60 Hz VSync, plus fixes for vehicle switching and engine shutdown
+- 📻 **Radio Studio 3.0:** draggable FM dial, live spectrum, and M1–M6 preset keys
+- ✨ **Startup animation:** the BusPlay logo, then “merhaba” (hello) and an iPhone-style app entrance
+
+**Also in the v1.1.6 series:** an animated Vehicle screen (5 diagnostic points and live gauges), iPadOS-style Settings, OyuncuyusBis Turkey map support, and 3D bus terminals.
+
+## ✨ Features
+
+| Area | What you get |
+|---|---|
+| **🏠 Home screen** | 3 pages, live widgets, and edit mode |
+| **🧭 Maps** | GPS and route synced with ETS2 |
+| **🎵 Media** | YouTube Music, Spotify, YouTube, and live radio |
+| **📞 Phone** | Bluetooth, keypad, contacts, recent calls, and messages |
+| **🌦️ Weather** | Hourly and 7-day forecast for your in-game location |
+| **🛍️ BusPlay Store** | Add or remove apps with one tap |
+| **🎨 Personalisation** | Liquid Glass transparency, built-in and custom wallpapers |
+| **📱 3D Cab iPad** | Live 30 / 60 / 90 FPS mirroring to the in-game tablet |
+
+## 📸 Screenshots
+
+The app interface shown here is in Turkish.
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/screen-home-widgets.webp" alt="Widget page" width="100%"><br><b>Widget page</b></td>
+<td width="50%" align="center"><img src="assets/screen-home-apps.webp" alt="Apps" width="100%"><br><b>Apps</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/screen-radio.webp" alt="Radio" width="100%"><br><b>Radio</b></td>
+<td width="50%" align="center"><img src="assets/screen-weather.webp" alt="Weather" width="100%"><br><b>Weather</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/screen-phone.webp" alt="Phone" width="100%"><br><b>Phone</b></td>
+<td width="50%" align="center"><img src="assets/screen-wallpapers.webp" alt="Appearance and wallpapers" width="100%"><br><b>Appearance and wallpapers</b></td>
+</tr>
+</table>
+
+### Inside the cab
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/in-cab-navigation.webp" alt="In-cab navigation" width="100%"><br><b>In-cab navigation</b></td>
+<td width="50%" align="center"><img src="assets/volvo-dashboard-gps.webp" alt="3D GPS on the Volvo display" width="100%"><br><b>3D GPS on the Volvo display</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/in-cab-media.webp" alt="In-cab media" width="100%"><br><b>In-cab media</b></td>
+<td width="50%" align="center"><img src="assets/screen-cabin-ipad.webp" alt="3D Cab iPad settings" width="100%"><br><b>3D Cab iPad settings</b></td>
+</tr>
+</table>
+
+## 🚌 Supported buses
+
+| Bus | Source |
+|---|---|
+| Mercedes-Benz Travego 16 SHD | OyuncuyusBis |
+| Mercedes-Benz Travego Special 15 | OyuncuyusBis |
+| Scania Touring | Coaches DLC |
+| MAN Lion’s Coach 2024 | Coaches DLC |
+| Volvo 9700 | Coaches DLC |
+
+## 🚀 Installation
+
+1. Download and run [BusPlaySetup.exe](https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe).
+2. Open BusPlay and install the plugin and cab mod under **Ayarlar (Settings) → 3D Kabin iPad**.
+3. Start ETS2; the GPS and telemetry connection status appears on screen.
+
+**Requirements:** Windows and Euro Truck Simulator 2. Some buses need the matching DLC or mod.
+
+## 🤝 Community and sponsor
+
+For updates and support, join our [Discord](https://discord.gg/Wv53ZEhAGc) server. Our official sponsor is **[Primus Hosting](https://primusnetwork.net.tr)**. Thank you for the support.
+
+## 📄 License
+
+BusPlay is proprietary, closed-source software. See [LICENSE.txt](LICENSE.txt) for the terms.
+
+<sub>Euro Truck Simulator 2 is a trademark of SCS Software; CarPlay and iPad are trademarks of Apple Inc. Other service and vehicle names belong to their owners. BusPlay is not affiliated with or endorsed by these companies.</sub>
