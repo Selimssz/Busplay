@@ -22,12 +22,7 @@ A CarPlay-style in-cab journey assistant for Euro Truck Simulator 2
 ## <img src="assets/h-en-new.svg" alt="🆕 New in v1.1.7 Beta 3" width="100%">
 
 <!--new-start-->
-- 🇹🇷 **OyuncuyusBis Turkey map:** the map mod is detected automatically and the update prompt appears right away
-- 🌉 **Clearer maps:** 3D overpasses and viaducts, clean motorway merges
-- 📷 **Speed camera alerts and signs:** with traffic fines on, speeding triggers a warning 500 m ahead, plus motorway signs and traffic lights
-- ⛽ **Facility icons:** adjacent fuel and repair stations share one card; terminal exits are separated from tolls
-- 📻 **New radio engine:** a native streaming engine for 24 live stations
-- ✨ **Smoother:** 60 FPS startup animation and Online Convoy 2.0
+See the [release notes for v1.1.7 Beta 3](https://github.com/Selimssz/Busplay/releases/latest) (in Turkish).
 <!--new-end-->
 
 ## <img src="assets/h-en-2.svg" alt="✨ Features" width="100%">

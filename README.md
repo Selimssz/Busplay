@@ -22,12 +22,8 @@ Euro Truck Simulator 2 için CarPlay tarzı kabin içi yolculuk asistanı
 ## <img src="assets/h-tr-new.svg" alt="🆕 v1.1.7 Beta 3 ile gelenler" width="100%">
 
 <!--new-start-->
-- 🇹🇷 **OyuncuyusBis Türkiye haritası:** harita modu otomatik algılanıyor, güncelleme uyarısı anında çıkıyor
-- 🌉 **Daha net haritalar:** 3D üst geçit ve viyadükler, temiz otoyol katılımları
-- 📷 **EDS uyarısı ve tabelalar:** trafik cezaları açıkken hız sınırı aşılırsa 500 m kala uyarı, otoyol tabelaları ve trafik ışıkları
-- ⛽ **Tesis ikonları:** yan yana benzinlik ve tamirhane tek kartta, otogar ve HGS ayrımı
-- 📻 **Yeni radyo motoru:** 24 canlı kanal için yerel akış motoru
-- ✨ **Daha akıcı:** 60 FPS açılış animasyonu ve Online Konvoy 2.0
+- **🇹🇷 OyuncuyusBis (OBM) Harita Bildirimi Düzeltmesi:** Kurulum sonrası OyuncuyusBis harita modu sonradan ETS2 mod klasörüne atıldığında eski harita durum dosyasının (map_mod_state.json) bildirimi gizlemesi hatası giderildi
+- **🗺️ Tüm OBM / OyuncuyusBis Dosya Adları & Çift Klasör Desteği:** 'OyuncuyusBisMap v1.5 Coach DLC.scs', 'Obm_v15 Coach DLC_07Ara.scs' ve tüm OBM/OyuncuyusBis harita modları otomatik tanınır
 <!--new-end-->
 
 ## <img src="assets/h-tr-2.svg" alt="✨ Özellikler" width="100%">
