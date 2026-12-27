@@ -1,9 +1,9 @@
 {
-  "version": "1.1.7.2-beta.2",
-  "title": "BusPlay v1.1.7 Beta 2 — OyuncuyusBisMap v1.5 Otomatik Mod Algılama & Harita Çizim Düzeltmesi",
+  "version": "1.1.7.3-beta.3",
+  "title": "BusPlay v1.1.7 Beta 3 — OyuncuyusBis Harita Bildirimi Düzeltmesi",
   "releaseDate": "2026-12-27",
   "mandatory": false,
-  "sha256": "65C820D3DF23546B12A994EE2776F7D82BF18502CE2D5105C5E587F43E512556",
+  "sha256": "9DEF283470AF251F6CEA1B1CE3993FC27DC880A55C470FA88FBCFDE37E350D20",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.7 Beta 2 Güncellemesi:\n• 🇹🇷 OyuncuyusBisMap v1.5 Coach DLC Otomatik Algılama & Çizim Düzeltmesi: Bitişik adlı 'OyuncuyusBisMap v1.5 Coach DLC.scs' ve tüm OyuncuyusBis Türkiye harita modlarının hem bildirim tarayıcısı hem de Rust harita motoru tarafından tanınmaması sorunu giderildi; mod klasörüne atıldığı anda 'OyuncuyusBis Haritası Bulundu — Haritayı Çiz' uyarısı otomatik çıkar ve Türkiye haritasını eksiksiz çizer\n• 🌉 3D Üst Geçit / Viyadük Karoları & Temiz Y-Çatal Kavşaklar: 15m beton viyadük genleşme karoları, alt yola düşen gölge ayrımı ve temiz otoyol katılımları\n• 📷 EDS Hız Radarı (500m), 1.819 Otoyol Tabelası & 4.380 Gerçek Trafik Işığı: E-5 · D100, O-3, O-4, O-7, E-80 tabelaları ve trafik cezası açık profillerde 500m kala sesli/görsel EDS hız uyarısı\n• ⛽ Yan Yana Benzinlik & Tamirhane Çift İkon + Otogar / HGS Ayrımı: Yan yana tesisler [⛽][🔧] ortak kartta görünür; otogar çıkışları artık HGS olarak algılanmaz\n• 📻 24/24 Yerel C# Radyo Motoru & Saf GPU 60 FPS Açılış Animasyonu: Tüm 24 canlı radyo kanalı kesintisiz çalar; ağır SVG filtreleri kaldırılarak açılış animasyonu 60 FPS akıcılığa alındı"
+  "notes": "BusPlay v1.1.7 Beta 3 Hata Düzeltmesi:\n• 🇹🇷 OyuncuyusBis (OBM) Harita Bildirimi Düzeltmesi: Kurulum sonrası OyuncuyusBis harita modu sonradan ETS2 mod klasörüne atıldığında eski harita durum dosyasının (map_mod_state.json) bildirimi gizlemesi hatası giderildi; artık mod eklendiğinde sağ üstte 'OyuncuyusBis Haritası Bulundu — Haritayı Güncelle' uyarısı anında çıkar\n• 🗺️ Tüm OBM / OyuncuyusBis Dosya Adları & Çift Klasör Desteği: 'OyuncuyusBisMap v1.5 Coach DLC.scs', 'Obm_v15 Coach DLC_07Ara.scs' ve tüm OBM/OyuncuyusBis harita modları otomatik tanınır; Belgeler / OneDrive çift klasörlerinde modun bulunduğu aktif ETS2 klasörü otomatik seçilir"
 }
