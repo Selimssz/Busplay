@@ -1,9 +1,9 @@
 ﻿{
-  "version": "1.1.8.2-beta.2",
-  "title": "BusPlay v1.1.8 Beta 2 — MAN/Volvo 3D GPS Yön, Kesintisiz Rota, Net Görüntü & Harita POI Widget Yaması",
-  "releaseDate": "2026-12-30",
+  "version": "1.1.8.3-beta.3",
+  "title": "BusPlay v1.1.8 Beta 3 — YouTube Music Siyah Alan & ETS2 1:1 G-Kuvveti Düzeltme Yaması",
+  "releaseDate": "2026-12-31",
   "mandatory": false,
-  "sha256": "55828E2062B2EAF8650D2A6B074EC9F3B8CF5C1AC2D8ECE96FAF66628CD360B8",
+  "sha256": "B2E8AE54FD481274B303207E322B0B3BE425383BA7603B864E92665D0762EEE7",
   "downloadUrl": "https://github.com/Selimssz/Busplay/releases/latest/download/BusPlaySetup.exe",
-  "notes": "BusPlay v1.1.8 Beta 2 Hata Düzeltme Yaması:\n• 🧭 MAN & Volvo Hayalet Ekran GPS Yön Düzeltmesi: Telemetri paketindeki yön alanının (heading) yanlış adla okunması nedeniyle kameranın sürekli Kuzey'e (0°) kilitlenip ters/hatalı akması sorunu giderildi; 3D gösterge haritası artık otobüs yönüyle birebir döner\n• 🛣️ Gösterge Ekranında Kesintisiz 3.2 km Rota Çizgisi: Virajlı yollarda 180 ham nokta sınırı ve otobüs arkasındaki noktalar yüzünden ~100 m ileride aniden kesilen yeşil rota düzeltildi; rota artık otobüs okunun altından başlayıp mesafeye göre akıllı seyreltme ile 3.2 km ufka kadar kesintisiz uzanır ve şerit içine tam oturur\n• ✨ Yüksek Netlik & Analitik Kenar Yumuşatma (AA): Gösterge 3D GPS'teki pikselli/tırtıklı yol ve şerit görünümü giderildi; highp fwidth() tabanlı analitik AA, Nyquist şerit kırpışma filtresi, incelmiş şerit geçişi ve 1.5x DPR (1920×810'a kadar) netleştirme eklendi\n• 📍 Gösterge Haritasına Canlı 3D POI Widget'ları: MAN ve Volvo 3D GPS ekranlarına yakın çevredeki otogar, benzinlik, tamirhane, garaj, galeri, HGS ve sınır kapısı 3D kartları (ikon, isim ve ETS2 mesafesiyle) eklendi"
+  "notes": "BusPlay v1.1.8 Beta 3 Hata Düzeltme Yaması:\n• 🎵 YouTube Music Siyah Alan Düzeltmesi: Kategori butonlarının altından itibaren tüm içerik alanını siyahla kapatan CSS overflow kırpması (html/body overflow-x: hidden) ve anonim VISITOR_DATA silinmesi giderildi; YouTube Music ana sayfa rafları ve sekme geçişleri artık eksiksiz yüklenir\n• 🎯 ETS2 1:1 G-Kuvveti Eksen Düzeltmesi: Sefer Bilgisayarı G-kuvveti topunun ETS2 Coaches DLC HUD'a göre ters hareket etmesi düzeltildi (frenleme yukarı/öne, gaz aşağı/arkaya, sağa viraj sola, sola viraj sağa savrulur)\n• 🧭 v1.1.8 Beta 2 Düzeltmeleri Dahil: MAN & Volvo hayalet ekran 3D GPS yön düzeltmesi, kesintisiz 3.2 km rota çizgisi, highp fwidth() analitik kenar yumuşatma (1.5x DPR) ve canlı 3D POI widget'ları"
 }
