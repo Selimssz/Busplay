@@ -40,7 +40,7 @@ jobs:
           def card(path, value):
               edit(path, lambda s: re.sub(r'(<text x="68" y="41"[^>]*>)[^<]*', lambda m: m[1] + value, s))
 
-          data = json.load(open("version.json", encoding="utf-8"))
+          data = json.load(open("version.json", encoding="utf-8-sig"))
           found = re.search(r"v(\d+(?:\.\d+)+(?: Beta \d+)?)", data.get("title", ""))
           ver = found[1] if found else data["version"]
 
