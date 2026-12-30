@@ -19,13 +19,12 @@ Euro Truck Simulator 2 için CarPlay tarzı kabin içi yolculuk asistanı
 
 </div>
 
-## <img src="assets/h-tr-new.svg" alt="🆕 v1.1.8 Beta 2 ile gelenler" width="100%">
+## <img src="assets/h-tr-new.svg" alt="🆕 v1.1.8 Beta 3 ile gelenler" width="100%">
 
 <!--new-start-->
-- **🧭 MAN & Volvo Hayalet Ekran GPS Yön Düzeltmesi:** Telemetri paketindeki yön alanının (heading) yanlış adla okunması nedeniyle kameranın sürekli Kuzey'e (0°) kilitlenip ters/hatalı akması sorunu giderildi
-- **🛣️ Gösterge Ekranında Kesintisiz 3.2 km Rota Çizgisi:** Virajlı yollarda 180 ham nokta sınırı ve otobüs arkasındaki noktalar yüzünden ~100 m ileride aniden kesilen yeşil rota düzeltildi
-- **✨ Yüksek Netlik & Analitik Kenar Yumuşatma (AA):** Gösterge 3D GPS'teki pikselli/tırtıklı yol ve şerit görünümü giderildi
-- **📍 Gösterge Haritasına Canlı 3D POI Widget'ları:** MAN ve Volvo 3D GPS ekranlarına yakın çevredeki otogar, benzinlik, tamirhane, garaj, galeri, HGS ve sınır kapısı 3D kartları (ikon, isim ve ETS2 mesafesiyle) eklendi
+- **🎵 YouTube Music Siyah Alan Düzeltmesi:** Kategori butonlarının altından itibaren tüm içerik alanını siyahla kapatan CSS overflow kırpması (html/body overflow-x: hidden) ve anonim VISITOR_DATA silinmesi giderildi
+- **🎯 ETS2 1:**1 G-Kuvveti Eksen Düzeltmesi: Sefer Bilgisayarı G-kuvveti topunun ETS2 Coaches DLC HUD'a göre ters hareket etmesi düzeltildi (frenleme yukarı/öne, gaz aşağı/arkaya, sağa viraj sola, sola viraj sağa savrulur)
+- **🧭 v1.1.8 Beta 2 Düzeltmeleri Dahil:** MAN & Volvo hayalet ekran 3D GPS yön düzeltmesi, kesintisiz 3.2 km rota çizgisi, highp fwidth() analitik kenar yumuşatma (1.5x DPR) ve canlı 3D POI widget'ları
 <!--new-end-->
 
 ## <img src="assets/h-tr-2.svg" alt="✨ Özellikler" width="100%">
