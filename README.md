@@ -19,15 +19,13 @@ Euro Truck Simulator 2 için CarPlay tarzı kabin içi yolculuk asistanı
 
 </div>
 
-## <img src="assets/h-tr-new.svg" alt="🆕 v1.1.8 ile gelenler" width="100%">
+## <img src="assets/h-tr-new.svg" alt="🆕 v1.1.8 Beta 2 ile gelenler" width="100%">
 
 <!--new-start-->
-- **⚡ %100 GPU Zero-Copy & Sıfır Kasma Motoru:** Hem 3D iPad (1280×800) hem de MAN/Volvo hayalet ekranı (1280×512) Prism3D R8G8B8A8 & B8G8R8A8 dokularında CPU RAM'e tek bayt kopyalamadan doğrudan VRAM üzerinden aktarılır
-- **🚌 Canlı Sefer Bilgisayarı & ETS2 Orijinal G-Kuvveti:** Çok duraklı Coaches DLC seferlerinde hareket halindeyken donan ilerleme çubuğu, kalan süre ve kalan mesafe düzeltildi
-- **🗺️ 3D GPS Ara Durak & Yön Tutarlılığı:** Çok duraklı seferlerde doğrudan son şehre çizmek yerine aktif ara durağa (busNextStop / gpsAhead[0]) yönlendirme yapılarak ETS2 araç içi GPS ile tam yol ve yön uyumu sağlandı
-- **🔊 Sol Cam & Mesafeli Dış Kamera Ses Akustiği:** Sol camdan dışarı bakınca ve dış kamerada fare tekerleğiyle otobüsten uzaklaşıp yakınlaştıkça 24 dB/oktav mesafeli ses boğuklaştırma (uzaklaştıkça derinleşir/kısılır, yakınlaştıkça netleşir)
-- **🎬 Google Film Siteleri Tam Ekran & Temiz YouTube:** Film sitelerindeki gömülü çapraz-domain iframe oynatıcılarda tek tıkla 896×560 tam ekran
-- **💬 Mesajlar & CarPlay Tasarım İyileştirmeleri:** Oval 896×560 CarPlay pencere tasarımı, oyun içi otomatik gizlenen pencere tuşları, Mesajlar üst/sekme taşma düzeltmesi ve alt senkron yazısının kaldırılması
+- **🧭 MAN & Volvo Hayalet Ekran GPS Yön Düzeltmesi:** Telemetri paketindeki yön alanının (heading) yanlış adla okunması nedeniyle kameranın sürekli Kuzey'e (0°) kilitlenip ters/hatalı akması sorunu giderildi
+- **🛣️ Gösterge Ekranında Kesintisiz 3.2 km Rota Çizgisi:** Virajlı yollarda 180 ham nokta sınırı ve otobüs arkasındaki noktalar yüzünden ~100 m ileride aniden kesilen yeşil rota düzeltildi
+- **✨ Yüksek Netlik & Analitik Kenar Yumuşatma (AA):** Gösterge 3D GPS'teki pikselli/tırtıklı yol ve şerit görünümü giderildi
+- **📍 Gösterge Haritasına Canlı 3D POI Widget'ları:** MAN ve Volvo 3D GPS ekranlarına yakın çevredeki otogar, benzinlik, tamirhane, garaj, galeri, HGS ve sınır kapısı 3D kartları (ikon, isim ve ETS2 mesafesiyle) eklendi
 <!--new-end-->
 
 ## <img src="assets/h-tr-2.svg" alt="✨ Özellikler" width="100%">
