@@ -19,11 +19,15 @@ Euro Truck Simulator 2 için CarPlay tarzı kabin içi yolculuk asistanı
 
 </div>
 
-## <img src="assets/h-tr-new.svg" alt="🆕 v1.1.7 Beta 3 ile gelenler" width="100%">
+## <img src="assets/h-tr-new.svg" alt="🆕 v1.1.8 ile gelenler" width="100%">
 
 <!--new-start-->
-- **🇹🇷 OyuncuyusBis (OBM) Harita Bildirimi Düzeltmesi:** Kurulum sonrası OyuncuyusBis harita modu sonradan ETS2 mod klasörüne atıldığında eski harita durum dosyasının (map_mod_state.json) bildirimi gizlemesi hatası giderildi
-- **🗺️ Tüm OBM / OyuncuyusBis Dosya Adları & Çift Klasör Desteği:** 'OyuncuyusBisMap v1.5 Coach DLC.scs', 'Obm_v15 Coach DLC_07Ara.scs' ve tüm OBM/OyuncuyusBis harita modları otomatik tanınır
+- **⚡ %100 GPU Zero-Copy & Sıfır Kasma Motoru:** Hem 3D iPad (1280×800) hem de MAN/Volvo hayalet ekranı (1280×512) Prism3D R8G8B8A8 & B8G8R8A8 dokularında CPU RAM'e tek bayt kopyalamadan doğrudan VRAM üzerinden aktarılır
+- **🚌 Canlı Sefer Bilgisayarı & ETS2 Orijinal G-Kuvveti:** Çok duraklı Coaches DLC seferlerinde hareket halindeyken donan ilerleme çubuğu, kalan süre ve kalan mesafe düzeltildi
+- **🗺️ 3D GPS Ara Durak & Yön Tutarlılığı:** Çok duraklı seferlerde doğrudan son şehre çizmek yerine aktif ara durağa (busNextStop / gpsAhead[0]) yönlendirme yapılarak ETS2 araç içi GPS ile tam yol ve yön uyumu sağlandı
+- **🔊 Sol Cam & Mesafeli Dış Kamera Ses Akustiği:** Sol camdan dışarı bakınca ve dış kamerada fare tekerleğiyle otobüsten uzaklaşıp yakınlaştıkça 24 dB/oktav mesafeli ses boğuklaştırma (uzaklaştıkça derinleşir/kısılır, yakınlaştıkça netleşir)
+- **🎬 Google Film Siteleri Tam Ekran & Temiz YouTube:** Film sitelerindeki gömülü çapraz-domain iframe oynatıcılarda tek tıkla 896×560 tam ekran
+- **💬 Mesajlar & CarPlay Tasarım İyileştirmeleri:** Oval 896×560 CarPlay pencere tasarımı, oyun içi otomatik gizlenen pencere tuşları, Mesajlar üst/sekme taşma düzeltmesi ve alt senkron yazısının kaldırılması
 <!--new-end-->
 
 ## <img src="assets/h-tr-2.svg" alt="✨ Özellikler" width="100%">

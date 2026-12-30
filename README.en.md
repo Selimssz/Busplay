@@ -19,10 +19,10 @@ A CarPlay-style in-cab journey assistant for Euro Truck Simulator 2
 
 </div>
 
-## <img src="assets/h-en-new.svg" alt="🆕 New in v1.1.7 Beta 3" width="100%">
+## <img src="assets/h-en-new.svg" alt="🆕 New in v1.1.8" width="100%">
 
 <!--new-start-->
-See the [release notes for v1.1.7 Beta 3](https://github.com/Selimssz/Busplay/releases/latest) (in Turkish).
+See the [release notes for v1.1.8](https://github.com/Selimssz/Busplay/releases/latest) (in Turkish).
 <!--new-end-->
 
 ## <img src="assets/h-en-2.svg" alt="✨ Features" width="100%">
